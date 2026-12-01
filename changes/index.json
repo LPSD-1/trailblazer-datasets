@@ -2,11 +2,11 @@
  "builds": {
   "containers/ways-east-anglia.tbmap": "2026-11-30T14:06:22Z",
   "containers/ways-midlands.tbmap": "2026-11-30T14:06:22Z",
-  "containers/ways-north.tbmap": "2026-11-30T14:06:22Z",
+  "containers/ways-north.tbmap": "2026-12-01T06:17:01Z",
   "containers/ways-overview.tbmap": "2026-11-30T14:06:22Z",
-  "containers/ways-south-east.tbmap": "2026-11-20T12:00:18Z",
-  "containers/ways-south-west.tbmap": "2026-11-30T15:29:58Z",
-  "containers/ways-wales.tbmap": "2026-11-30T15:29:58Z"
+  "containers/ways-south-east.tbmap": "2026-12-01T06:17:01Z",
+  "containers/ways-south-west.tbmap": "2026-12-01T06:17:01Z",
+  "containers/ways-wales.tbmap": "2026-12-01T06:17:01Z"
  },
  "changesets": [
   {
@@ -132,16 +132,6 @@
   {
    "bytes": 1634304,
    "container": "containers/ways-north.tbmap",
-   "file": "changes/gb-north/20261123T132115Z-20261124T140215Z.tbchange",
-   "from": "2026-11-23T13:21:15Z",
-   "pack": "gb-north",
-   "sha256": "f872a08edf0ce8b1aa7175de8d7982357cea011c31bd5e5748622664f596f552",
-   "signature": "VbEuK2JyQSLEVU3FxE5HdAJeXQz1yMbqQWPclmdjF5Sjnd4HpoZK9hwIweqBuYBBDTPZE3uuo2c6emhQLyHnDA==",
-   "to": "2026-11-24T14:02:15Z"
-  },
-  {
-   "bytes": 1634304,
-   "container": "containers/ways-north.tbmap",
    "file": "changes/gb-north/20261124T140215Z-20261125T131812Z.tbchange",
    "from": "2026-11-24T14:02:15Z",
    "pack": "gb-north",
@@ -188,6 +178,16 @@
    "sha256": "3df80206d8096b8c99b649881fde367558fefb28f7042c7d7005fe60d63ec4f3",
    "signature": "MoUtW3EV/G42xIW0dbWtFjZBK05yXDYDg1+3CrohUTpJZAbYZR8U35Dl0YFVZFnkusrIpFoV8W35zY3u4kQyBA==",
    "to": "2026-11-30T14:06:22Z"
+  },
+  {
+   "bytes": 136704,
+   "container": "containers/ways-north.tbmap",
+   "file": "changes/gb-north/20261130T140622Z-20261201T061701Z.tbchange",
+   "from": "2026-11-30T14:06:22Z",
+   "pack": "gb-north",
+   "sha256": "97f38ee56f1f8ea6a5410021a2cfb29334ea9f67348f9f607ca1fa8279d05667",
+   "signature": "2K0XRZ7ouXkDcn0pvMBVYZVCBG2f4xUyyN/5JeQ4aronSlJ6QG9KzweOl3VdAamrPR2ooUKgwQUJbC8FQHGwBA==",
+   "to": "2026-12-01T06:17:01Z"
   },
   {
    "bytes": 16896,
@@ -250,16 +250,6 @@
    "to": "2026-11-30T14:06:22Z"
   },
   {
-   "bytes": 2990080,
-   "container": "containers/ways-south-east.tbmap",
-   "file": "changes/gb-south-east/20261001T231721Z-20261003T051556Z.tbchange",
-   "from": "2026-10-01T23:17:21Z",
-   "pack": "gb-south-east",
-   "sha256": "8765aa01577079563b51866353ca66542010ebedec49882f9437f905a3d07d82",
-   "signature": "ENdoH14TdKy2+DNPqWvw0hc71Py6o+dQNG0a1SJXahJmbJv6P/yXChBdu1bffiRxGPcwC0UWzmYz9Ggup71LCw==",
-   "to": "2026-10-03T05:15:56Z"
-  },
-  {
    "bytes": 1773568,
    "container": "containers/ways-south-east.tbmap",
    "file": "changes/gb-south-east/20261003T051556Z-20261007T102745Z.tbchange",
@@ -310,14 +300,14 @@
    "to": "2026-11-20T12:00:18Z"
   },
   {
-   "bytes": 1417216,
-   "container": "containers/ways-south-west.tbmap",
-   "file": "changes/gb-south-west/20261001T231721Z-20261003T051556Z.tbchange",
-   "from": "2026-10-01T23:17:21Z",
-   "pack": "gb-south-west",
-   "sha256": "39adee66d338c55705299145b445044ff595373bad09169f0a7b62d11ffcd558",
-   "signature": "un97oxO0FaqUtF4p0zlEhGRptV2gIJ/Mrgy53mJIjTTnQ1hrMtLcEIvStVdvKjTK05MkE7U11idAvH4xR/KpDQ==",
-   "to": "2026-10-03T05:15:56Z"
+   "bytes": 253440,
+   "container": "containers/ways-south-east.tbmap",
+   "file": "changes/gb-south-east/20261120T120018Z-20261201T061701Z.tbchange",
+   "from": "2026-11-20T12:00:18Z",
+   "pack": "gb-south-east",
+   "sha256": "0b00331c5086ea894e81390e01afca04142c0895da0d1bb22747d27f77bad055",
+   "signature": "UiKEO6VDohXxJ76b0mqzaEWkoo9eSJV5jsBgCPz5S2xJloR9i+wzFYtEpmxJoQvqtBEtm8oWUVx9RxnWZq9VCg==",
+   "to": "2026-12-01T06:17:01Z"
   },
   {
    "bytes": 60416,
@@ -370,14 +360,14 @@
    "to": "2026-11-30T15:29:58Z"
   },
   {
-   "bytes": 1544192,
-   "container": "containers/ways-wales.tbmap",
-   "file": "changes/gb-wales/20261001T231721Z-20261003T051556Z.tbchange",
-   "from": "2026-10-01T23:17:21Z",
-   "pack": "gb-wales",
-   "sha256": "c52f49a9de3182bcd3e2f29390a6195646bf2da74db10f345ad68fff40a51420",
-   "signature": "CD/J6Pu4EN88cUgKtF5C6lcU4cGAvCeEhXfiX5StmsFXKeh2dE0Y8E+CnkFwoSkNH74s16ZGjsgeVbd8bLlxBg==",
-   "to": "2026-10-03T05:15:56Z"
+   "bytes": 119296,
+   "container": "containers/ways-south-west.tbmap",
+   "file": "changes/gb-south-west/20261130T152958Z-20261201T061701Z.tbchange",
+   "from": "2026-11-30T15:29:58Z",
+   "pack": "gb-south-west",
+   "sha256": "bdc4ef4809980c8afc728b82317c612dbdd935911563e5f8e690afc314dcfa8c",
+   "signature": "HEfNlqLWbOVDNYzX1t+FlcwXDmHP4c3G1LmeI64CEmaDFktX5z9+yt+yec/Q5htPqmy62Jri0267TYrMDApMCg==",
+   "to": "2026-12-01T06:17:01Z"
   },
   {
    "bytes": 80896,
@@ -428,6 +418,16 @@
    "sha256": "fc07adc18cde1dad15050b0f27100aac75c1542e831b58a500828c06dc1ce905",
    "signature": "ZqbpgWzvlaRokzwiymVGnUkzCvLS5NCq6f2sqEsVCVVhq5B+CJC8JwDZk3wc4jh/iQ6VPRUsI7HvGvQ1TZQuBQ==",
    "to": "2026-11-30T15:29:58Z"
+  },
+  {
+   "bytes": 86528,
+   "container": "containers/ways-wales.tbmap",
+   "file": "changes/gb-wales/20261130T152958Z-20261201T061701Z.tbchange",
+   "from": "2026-11-30T15:29:58Z",
+   "pack": "gb-wales",
+   "sha256": "6c12c5bc8551e130ab3d79e7858d86e345b90a573d78fafb47bd4e9c8d9a4c1d",
+   "signature": "9RZioTSLg7BU/rKViM59sz6jpkYDo84ZVnIPKoWwazLMWfpPzyievyShGhKhdOFjpBd7PJ4X8+OMcB4ecPPlCw==",
+   "to": "2026-12-01T06:17:01Z"
   }
  ],
  "schema": 1
