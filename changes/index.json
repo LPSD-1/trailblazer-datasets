@@ -1,24 +1,14 @@
 {
  "builds": {
-  "containers/ways-east-anglia.tbmap": "2026-11-30T14:06:22Z",
-  "containers/ways-midlands.tbmap": "2026-11-30T14:06:22Z",
-  "containers/ways-north.tbmap": "2026-12-01T06:17:01Z",
-  "containers/ways-overview.tbmap": "2026-11-30T14:06:22Z",
+  "containers/ways-east-anglia.tbmap": "2026-12-02T07:09:56Z",
+  "containers/ways-midlands.tbmap": "2026-12-02T07:09:56Z",
+  "containers/ways-north.tbmap": "2026-12-02T07:09:56Z",
+  "containers/ways-overview.tbmap": "2026-12-02T07:09:56Z",
   "containers/ways-south-east.tbmap": "2026-12-01T06:17:01Z",
   "containers/ways-south-west.tbmap": "2026-12-01T06:17:01Z",
   "containers/ways-wales.tbmap": "2026-12-01T06:17:01Z"
  },
  "changesets": [
-  {
-   "bytes": 1331200,
-   "container": "containers/ways-east-anglia.tbmap",
-   "file": "changes/gb-east-anglia/20261124T140215Z-20261125T131812Z.tbchange",
-   "from": "2026-11-24T14:02:15Z",
-   "pack": "gb-east-anglia",
-   "sha256": "c598cd5f3334d02c9a1d1084711ba492d618386fde7b797f721cac9d4a1da8ee",
-   "signature": "qjVqNhmX0CMOyC6Joj8KfVr8hcjj50fnPemYTgZJBtVZcWEUHTmxnF5fGqzJKO/WJmgx5n945axbnuRzFjsZAw==",
-   "to": "2026-11-25T13:18:12Z"
-  },
   {
    "bytes": 1331200,
    "container": "containers/ways-east-anglia.tbmap",
@@ -70,14 +60,14 @@
    "to": "2026-11-30T14:06:22Z"
   },
   {
-   "bytes": 1294336,
-   "container": "containers/ways-midlands.tbmap",
-   "file": "changes/gb-midlands/20261123T132115Z-20261124T140215Z.tbchange",
-   "from": "2026-11-23T13:21:15Z",
-   "pack": "gb-midlands",
-   "sha256": "4b422a12f2af952e7da2f31617e3d12819452017c6e3290943587d26387b784d",
-   "signature": "iTLSQ/9jtS6Pp5gamfwKUXZRmZdvQ1e2BfWO9o4qsRnk6I7R2zcr5BmaQWJr7C33hg0Qr5DJoVbcOnHmRywtDA==",
-   "to": "2026-11-24T14:02:15Z"
+   "bytes": 1331200,
+   "container": "containers/ways-east-anglia.tbmap",
+   "file": "changes/gb-east-anglia/20261130T140622Z-20261202T070956Z.tbchange",
+   "from": "2026-11-30T14:06:22Z",
+   "pack": "gb-east-anglia",
+   "sha256": "3347a638daefa6bea6d3a226ef3ae8f6e15c90f5864c627bc65b0bf69f3dc15b",
+   "signature": "jLUoqFHZJMjEJ1EnL25RjIo5BKuetlDh1+QP0qg7PjFk26rHvSXtksROowydDbE1U7zy5JMe4YnJx5QvDbpFDQ==",
+   "to": "2026-12-02T07:09:56Z"
   },
   {
    "bytes": 1294336,
@@ -130,14 +120,14 @@
    "to": "2026-11-30T14:06:22Z"
   },
   {
-   "bytes": 1634304,
-   "container": "containers/ways-north.tbmap",
-   "file": "changes/gb-north/20261124T140215Z-20261125T131812Z.tbchange",
-   "from": "2026-11-24T14:02:15Z",
-   "pack": "gb-north",
-   "sha256": "4756c9762d818754b25b526dddb0ad0a955a7a3499ef31221d00be4fb7fc3055",
-   "signature": "KNu9atcibEWqj7QVoFJtF8yLKJOZdLFg6A/Ixly2bjAHtJPCIBUEyX/8pU2QRReqT23CdchuWf4PEy1pEBZ/BQ==",
-   "to": "2026-11-25T13:18:12Z"
+   "bytes": 1294336,
+   "container": "containers/ways-midlands.tbmap",
+   "file": "changes/gb-midlands/20261130T140622Z-20261202T070956Z.tbchange",
+   "from": "2026-11-30T14:06:22Z",
+   "pack": "gb-midlands",
+   "sha256": "0b084492ca75ac891f2aa28b7421beb6f14bdad1691ec5e854015ead6c54bcb9",
+   "signature": "UOZcQlU0JK/jem/nZALN8XFuyJPmBm0zN27BGN2NVMTzUC3ZSc7tyq6z9H9A7ovew+BSNlRVW9tHefYOYEwjDg==",
+   "to": "2026-12-02T07:09:56Z"
   },
   {
    "bytes": 1634304,
@@ -190,14 +180,14 @@
    "to": "2026-12-01T06:17:01Z"
   },
   {
-   "bytes": 16896,
-   "container": "containers/ways-overview.tbmap",
-   "file": "changes/gb-overview/20261124T140215Z-20261125T131812Z.tbchange",
-   "from": "2026-11-24T14:02:15Z",
-   "pack": "gb-overview",
-   "sha256": "f0b493820ae812cc411aec57dac2ae261f1c36b352c290f4bb613f158f35459c",
-   "signature": "cDDg9XiNUYtdqRIiTzgcxjMfyAsycJS5IflhDldhzmzSjuuI83VrKHUyAbrrG285qQOByYR89t1GdNuIHOs5DQ==",
-   "to": "2026-11-25T13:18:12Z"
+   "bytes": 1634304,
+   "container": "containers/ways-north.tbmap",
+   "file": "changes/gb-north/20261201T061701Z-20261202T070956Z.tbchange",
+   "from": "2026-12-01T06:17:01Z",
+   "pack": "gb-north",
+   "sha256": "401442e7a23c7ab79e751db9c95901b942c1a573f6c76f39dd0bb88f9535a3b8",
+   "signature": "4VIYJ1Akr/bswracwGNeIvsUTAc/EigpaEnNHeaHew8Es0q6S3WLxXb+hGg/CdysKlBU2DHEa7Fb97Nf6jW9Dw==",
+   "to": "2026-12-02T07:09:56Z"
   },
   {
    "bytes": 16896,
@@ -248,6 +238,16 @@
    "sha256": "307a4bce6934bb045649125844672d0e31a6a945a77c9e95d5cec53fa7ad6a46",
    "signature": "94YT2YaLBrVpa5mCpvz52XaDWUvJuwTNa9ihZEpwbXybEE2DHI9LwUiByhgNndAqkXtzERsiQUXRUrxwCvsYCw==",
    "to": "2026-11-30T14:06:22Z"
+  },
+  {
+   "bytes": 16896,
+   "container": "containers/ways-overview.tbmap",
+   "file": "changes/gb-overview/20261130T140622Z-20261202T070956Z.tbchange",
+   "from": "2026-11-30T14:06:22Z",
+   "pack": "gb-overview",
+   "sha256": "aa91662bb1eab4b4b96b1885c40ef90fc6b50a49a8c2bbb975bb9a9a6713b35d",
+   "signature": "e8EADXwgbZkslNyDRo/zqHrc+glur6VaGCVkZ6Qv1LsC4tOEH80sxQbMh2mGjnwmhmz2LZRirwYk/YTtzemkDA==",
+   "to": "2026-12-02T07:09:56Z"
   },
   {
    "bytes": 1773568,
