@@ -3,7 +3,7 @@
   "changed": false,
   "council": "Bracknell Forest Council",
   "failing_since": null,
-  "last_ok": "2026-12-05",
+  "last_ok": "2026-12-06",
   "merge": {
    "added": [],
    "dropped": [],
@@ -21,7 +21,7 @@
   "changed": false,
   "council": "Central Bedfordshire Council",
   "failing_since": null,
-  "last_ok": "2026-12-05",
+  "last_ok": "2026-12-06",
   "merge": {
    "added": [],
    "dropped": [],
@@ -50,17 +50,28 @@
   "ok": false
  },
  "CB": {
+  "changed": false,
   "council": "Cambridgeshire County Council",
-  "error": "maps.cambridgeshire.gov.uk refused https://maps.cambridgeshire.gov.uk/getows.ashx?mapsource=ccc/inspire&SERVICE=WFS&VERSION=1.1.0&REQUEST=GetFeature&typeName=ccc%3Apublic_rights_of_way&outputFormat=application%2Fjson%3B+subtype%3Dgeojson&FILTER=%3CFilter+xmlns%3D%22http%3A%2F%2Fwww.opengis.net%2Fogc",
-  "failing_since": "2026-12-05",
-  "last_ok": "2026-12-04",
-  "ok": false
+  "failing_since": null,
+  "last_ok": "2026-12-06",
+  "merge": {
+   "added": [],
+   "dropped": [],
+   "kept": 441,
+   "new_share": 0.0,
+   "rowmaps": 441,
+   "used": true,
+   "why_not": null
+  },
+  "ok": true,
+  "records": 401,
+  "ways": 401
  },
  "CC": {
   "changed": false,
   "council": "Cheshire West and Chester Council",
   "failing_since": null,
-  "last_ok": "2026-12-05",
+  "last_ok": "2026-12-06",
   "merge": {
    "added": [],
    "dropped": [],
@@ -78,7 +89,7 @@
   "changed": false,
   "council": "Cheshire East Council",
   "failing_since": null,
-  "last_ok": "2026-12-05",
+  "last_ok": "2026-12-06",
   "merge": {
    "added": [],
    "dropped": [],
@@ -93,22 +104,11 @@
   "ways": 28
  },
  "DN": {
-  "changed": false,
   "council": "Devon County Council",
-  "failing_since": null,
+  "error": "service error from https://map.devon.gov.uk/arcgis/rest/services/Environment/Public_Access/MapServer/0/query?where=Status%3D%27Byway%27&outFields=%2A&f=json&returnGeometry=true&outSR=27700&resultOffset=0&resultRecordCount=1000: {'code': 500, 'message': 'Cannot invoke \"com.esri.secure.crypto.Symmetri",
+  "failing_since": "2026-12-06",
   "last_ok": "2026-12-05",
-  "merge": {
-   "added": [],
-   "dropped": [],
-   "kept": 178,
-   "new_share": 0.0,
-   "rowmaps": 178,
-   "used": true,
-   "why_not": null
-  },
-  "ok": true,
-  "records": 178,
-  "ways": 178
+  "ok": false
  },
  "DU": {
   "changed": false,
@@ -132,7 +132,7 @@
   "changed": true,
   "council": "Derbyshire County Council",
   "failing_since": null,
-  "last_ok": "2026-12-05",
+  "last_ok": "2026-12-06",
   "merge": {
    "added": [],
    "dropped": [],
@@ -168,7 +168,7 @@
   "changed": false,
   "council": "East Sussex County Council",
   "failing_since": null,
-  "last_ok": "2026-12-05",
+  "last_ok": "2026-12-06",
   "merge": {
    "added": [],
    "dropped": [],
@@ -186,7 +186,7 @@
   "changed": false,
   "council": "Essex County Council",
   "failing_since": null,
-  "last_ok": "2026-12-05",
+  "last_ok": "2026-12-06",
   "merge": {
    "added": [],
    "dropped": [],
@@ -204,7 +204,7 @@
   "changed": false,
   "council": "Hertfordshire County Council",
   "failing_since": null,
-  "last_ok": "2026-12-05",
+  "last_ok": "2026-12-06",
   "merge": {
    "added": [],
    "dropped": [],
@@ -222,7 +222,7 @@
   "changed": false,
   "council": "Hampshire County Council",
   "failing_since": null,
-  "last_ok": "2026-12-05",
+  "last_ok": "2026-12-06",
   "merge": {
    "added": [
     "HP|Abbotts Ann|001/KS101-HST01/1"
@@ -242,7 +242,7 @@
   "changed": false,
   "council": "Isle of Wight Council",
   "failing_since": null,
-  "last_ok": "2026-12-05",
+  "last_ok": "2026-12-06",
   "merge": {
    "added": [],
    "dropped": [
@@ -315,10 +315,10 @@
   "ways": 37
  },
  "LA": {
-  "changed": true,
+  "changed": false,
   "council": "Lancashire County Council",
   "failing_since": null,
-  "last_ok": "2026-12-05",
+  "last_ok": "2026-12-06",
   "merge": {
    "added": [
     "LA|0106|026",
@@ -357,7 +357,7 @@
   "changed": false,
   "council": "Northumberland County Council",
   "failing_since": null,
-  "last_ok": "2026-12-05",
+  "last_ok": "2026-12-06",
   "merge": {
    "added": [
     "ND|502|155",
@@ -385,7 +385,7 @@
   "changed": false,
   "council": "Oxfordshire County Council",
   "failing_since": null,
-  "last_ok": "2026-12-05",
+  "last_ok": "2026-12-06",
   "merge": {
    "added": [],
    "dropped": [],
@@ -446,7 +446,7 @@
   "changed": false,
   "council": "Wokingham Borough Council",
   "failing_since": null,
-  "last_ok": "2026-12-05",
+  "last_ok": "2026-12-06",
   "merge": {
    "added": [],
    "dropped": [],
@@ -482,7 +482,7 @@
   "changed": false,
   "council": "Wiltshire Council",
   "failing_since": null,
-  "last_ok": "2026-12-05",
+  "last_ok": "2026-12-06",
   "merge": {
    "added": [],
    "dropped": [],
