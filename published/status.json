@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-08T19:50:52Z",
+ "generated": "2026-12-08T20:51:35Z",
  "datasets": [
   {
    "id": "lanes",
@@ -17,9 +17,9 @@
    "name": "Traffic orders and closures",
    "what": "Legal orders and closures on the lanes, from the Department for Transport's D-TRO service and councils' own notices",
    "schedule": "Every 6 hours",
-   "last_run": "2026-12-08T03:38:52Z",
+   "last_run": "2026-12-08T20:35:55Z",
    "result": "ok",
-   "last_ok": "2026-12-08T03:38:52Z",
+   "last_ok": "2026-12-08T20:35:55Z",
    "data_as_of": "2026-12-08"
   },
   {
@@ -143,7 +143,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 944,
+   "dtro_records": 949,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -416,7 +416,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 1942,
+   "dtro_records": 1949,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -519,7 +519,7 @@
    "kind": "council",
    "byways": 17,
    "unsurfaced_roads": 0,
-   "dtro_records": 292,
+   "dtro_records": 294,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -543,7 +543,7 @@
    "kind": "council",
    "byways": 385,
    "unsurfaced_roads": 0,
-   "dtro_records": 5851,
+   "dtro_records": 5884,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -617,7 +617,7 @@
    "kind": "council",
    "byways": 28,
    "unsurfaced_roads": 0,
-   "dtro_records": 2905,
+   "dtro_records": 2913,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -765,7 +765,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 391,
+   "dtro_records": 392,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -875,7 +875,7 @@
    "kind": "council",
    "byways": 12,
    "unsurfaced_roads": 0,
-   "dtro_records": 1752,
+   "dtro_records": 1759,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -954,7 +954,7 @@
    "kind": "council",
    "byways": 59,
    "unsurfaced_roads": 0,
-   "dtro_records": 2317,
+   "dtro_records": 2320,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1027,7 +1027,7 @@
    "kind": "council",
    "byways": 189,
    "unsurfaced_roads": 0,
-   "dtro_records": 3306,
+   "dtro_records": 3320,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1079,7 +1079,7 @@
    "kind": "council",
    "byways": 289,
    "unsurfaced_roads": 0,
-   "dtro_records": 12655,
+   "dtro_records": 12668,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1143,7 +1143,7 @@
    "kind": "council",
    "byways": 8,
    "unsurfaced_roads": 0,
-   "dtro_records": 271,
+   "dtro_records": 274,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1186,7 +1186,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 17,
+   "dtro_records": 20,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1712,7 +1712,7 @@
    "kind": "council",
    "byways": 169,
    "unsurfaced_roads": 0,
-   "dtro_records": 4220,
+   "dtro_records": 4221,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1755,7 +1755,7 @@
    "kind": "council",
    "byways": 55,
    "unsurfaced_roads": 370,
-   "dtro_records": 8848,
+   "dtro_records": 8856,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1819,7 +1819,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 1417,
+   "dtro_records": 1421,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1952,7 +1952,7 @@
    "kind": "council",
    "byways": 75,
    "unsurfaced_roads": 545,
-   "dtro_records": 4733,
+   "dtro_records": 4737,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2140,7 +2140,7 @@
    "kind": "council",
    "byways": 431,
    "unsurfaced_roads": 75,
-   "dtro_records": 1319,
+   "dtro_records": 1327,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2215,7 +2215,7 @@
    "kind": "council",
    "byways": 137,
    "unsurfaced_roads": 0,
-   "dtro_records": 4771,
+   "dtro_records": 4774,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2258,7 +2258,7 @@
    "kind": "council",
    "byways": 218,
    "unsurfaced_roads": 41,
-   "dtro_records": 745,
+   "dtro_records": 754,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2403,7 +2403,7 @@
    "kind": "council",
    "byways": 25,
    "unsurfaced_roads": 0,
-   "dtro_records": 68,
+   "dtro_records": 69,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2440,7 +2440,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 318,
+   "dtro_records": 319,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2564,7 +2564,7 @@
    "kind": "council",
    "byways": 24,
    "unsurfaced_roads": 0,
-   "dtro_records": 1187,
+   "dtro_records": 1190,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2811,7 +2811,7 @@
    "kind": "council",
    "byways": 69,
    "unsurfaced_roads": 0,
-   "dtro_records": 4898,
+   "dtro_records": 4902,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2937,7 +2937,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 934,
+   "dtro_records": 938,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -3245,7 +3245,7 @@
    "kind": "council",
    "byways": 20,
    "unsurfaced_roads": 0,
-   "dtro_records": 6759,
+   "dtro_records": 6771,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -3333,7 +3333,7 @@
    "kind": "council",
    "byways": 46,
    "unsurfaced_roads": 0,
-   "dtro_records": 2141,
+   "dtro_records": 2142,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -3412,7 +3412,7 @@
    "kind": "council",
    "byways": 602,
    "unsurfaced_roads": 0,
-   "dtro_records": 4221,
+   "dtro_records": 4224,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -3515,7 +3515,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 782,
+   "dtro_records": 783,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
