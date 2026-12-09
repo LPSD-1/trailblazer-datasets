@@ -13,7 +13,7 @@
   "items": 0,
   "last_ok": "2026-12-09",
   "name": "Ceredigion County Council - live road closures (WFS)",
-  "records": 164,
+  "records": 162,
   "review": 0,
   "unmatched": 0
  },
@@ -31,7 +31,7 @@
   "items": 4,
   "last_ok": "2026-12-09",
   "name": "Dorset Council - rights of way closures (WFS)",
-  "records": 75,
+  "records": 74,
   "review": 0,
   "unmatched": 0
  },
@@ -85,7 +85,7 @@
   "items": 0,
   "last_ok": "2026-12-09",
   "name": "Somerset Council - rights of way closures and traffic orders",
-  "records": 789,
+  "records": 794,
   "review": 0,
   "unmatched": 0
  },
@@ -109,6 +109,8 @@
  },
  "west-berkshire-closures": {
   "authority": "West Berkshire",
+  "error": "robots.txt on gis.westberks.gov.uk disallows https://gis.westberks.gov.uk/server/rest/services/Layers/PUBLIC_RIGHTS_OF_WAY_CLOSURES/FeatureServer/2/query?where=Active%3D%27y%27&outFields=OBJECTID%2CId%2CTRO_title%2CStart%2CFinish%2CNotes%2CRoutecode%2CPermOrTemp%2CActive&f=json&returnGeometry=true&o",
+  "failing_since": "2026-12-09",
   "items": 63,
   "last_ok": "2026-12-09",
   "name": "West Berkshire Council - public rights of way orders layer",
