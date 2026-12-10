@@ -3,7 +3,7 @@
   "changed": false,
   "council": "Bracknell Forest Council",
   "failing_since": null,
-  "last_ok": "2026-12-09",
+  "last_ok": "2026-12-10",
   "merge": {
    "added": [],
    "dropped": [],
@@ -21,7 +21,7 @@
   "changed": false,
   "council": "Central Bedfordshire Council",
   "failing_since": null,
-  "last_ok": "2026-12-09",
+  "last_ok": "2026-12-10",
   "merge": {
    "added": [],
    "dropped": [],
@@ -53,7 +53,7 @@
   "changed": false,
   "council": "Cambridgeshire County Council",
   "failing_since": null,
-  "last_ok": "2026-12-09",
+  "last_ok": "2026-12-10",
   "merge": {
    "added": [],
    "dropped": [],
@@ -71,7 +71,7 @@
   "changed": false,
   "council": "Cheshire West and Chester Council",
   "failing_since": null,
-  "last_ok": "2026-12-09",
+  "last_ok": "2026-12-10",
   "merge": {
    "added": [],
    "dropped": [],
@@ -89,7 +89,7 @@
   "changed": false,
   "council": "Cheshire East Council",
   "failing_since": null,
-  "last_ok": "2026-12-09",
+  "last_ok": "2026-12-10",
   "merge": {
    "added": [],
    "dropped": [],
@@ -107,7 +107,7 @@
   "changed": false,
   "council": "Devon County Council",
   "failing_since": null,
-  "last_ok": "2026-12-09",
+  "last_ok": "2026-12-10",
   "merge": {
    "added": [],
    "dropped": [],
@@ -143,7 +143,7 @@
   "changed": true,
   "council": "Derbyshire County Council",
   "failing_since": null,
-  "last_ok": "2026-12-09",
+  "last_ok": "2026-12-10",
   "merge": {
    "added": [],
    "dropped": [],
@@ -179,7 +179,7 @@
   "changed": false,
   "council": "East Sussex County Council",
   "failing_since": null,
-  "last_ok": "2026-12-09",
+  "last_ok": "2026-12-10",
   "merge": {
    "added": [],
    "dropped": [],
@@ -197,7 +197,7 @@
   "changed": false,
   "council": "Essex County Council",
   "failing_since": null,
-  "last_ok": "2026-12-09",
+  "last_ok": "2026-12-10",
   "merge": {
    "added": [],
    "dropped": [],
@@ -215,7 +215,7 @@
   "changed": false,
   "council": "Hertfordshire County Council",
   "failing_since": null,
-  "last_ok": "2026-12-09",
+  "last_ok": "2026-12-10",
   "merge": {
    "added": [],
    "dropped": [],
@@ -233,7 +233,7 @@
   "changed": false,
   "council": "Hampshire County Council",
   "failing_since": null,
-  "last_ok": "2026-12-09",
+  "last_ok": "2026-12-10",
   "merge": {
    "added": [
     "HP|Abbotts Ann|001/KS101-HST01/1"
@@ -253,7 +253,7 @@
   "changed": false,
   "council": "Isle of Wight Council",
   "failing_since": null,
-  "last_ok": "2026-12-09",
+  "last_ok": "2026-12-10",
   "merge": {
    "added": [],
    "dropped": [
@@ -326,10 +326,10 @@
   "ways": 37
  },
  "LA": {
-  "changed": true,
+  "changed": false,
   "council": "Lancashire County Council",
   "failing_since": null,
-  "last_ok": "2026-12-09",
+  "last_ok": "2026-12-10",
   "merge": {
    "added": [
     "LA|0106|026",
@@ -368,7 +368,7 @@
   "changed": false,
   "council": "Northumberland County Council",
   "failing_since": null,
-  "last_ok": "2026-12-09",
+  "last_ok": "2026-12-10",
   "merge": {
    "added": [
     "ND|502|155",
@@ -396,7 +396,7 @@
   "changed": false,
   "council": "Oxfordshire County Council",
   "failing_since": null,
-  "last_ok": "2026-12-09",
+  "last_ok": "2026-12-10",
   "merge": {
    "added": [],
    "dropped": [],
@@ -447,17 +447,28 @@
   "ways": 371
  },
  "WB": {
+  "changed": true,
   "council": "West Berkshire Council",
-  "error": "robots.txt on gis.westberks.gov.uk disallows https://gis.westberks.gov.uk/server/rest/services/Layers/PUBLIC_RIGHTS_OF_WAY/FeatureServer/1/query?where=StatusDescr%3D%27BOAT%27&outFields=OBJECTID%2CRouteCode%2CParishDescr%2CRouteNo%2CStatusDescr&f=json&returnGeometry=true&outSR=27700&resultOffset=0&r",
-  "failing_since": "2026-12-09",
-  "last_ok": "2026-12-08",
-  "ok": false
+  "failing_since": null,
+  "last_ok": "2026-12-10",
+  "merge": {
+   "added": [],
+   "dropped": [],
+   "kept": 484,
+   "new_share": 0.0,
+   "rowmaps": 484,
+   "used": true,
+   "why_not": null
+  },
+  "ok": true,
+  "records": 484,
+  "ways": 484
  },
  "WJ": {
   "changed": false,
   "council": "Wokingham Borough Council",
   "failing_since": null,
-  "last_ok": "2026-12-09",
+  "last_ok": "2026-12-10",
   "merge": {
    "added": [],
    "dropped": [],
@@ -490,11 +501,22 @@
   "ways": 8
  },
  "WT": {
+  "changed": false,
   "council": "Wiltshire Council",
-  "error": "robots.txt on maps.wiltshire.gov.uk disallows https://maps.wiltshire.gov.uk/arcgis/rest/services/OpenData/PublicRightsofWay/FeatureServer/0/query?where=TYPE%3D%271%27&outFields=%2A&f=json&returnGeometry=true&outSR=27700&resultOffset=0&resultRecordCount=1000",
-  "failing_since": "2026-12-09",
-  "last_ok": "2026-12-08",
-  "ok": false
+  "failing_since": null,
+  "last_ok": "2026-12-10",
+  "merge": {
+   "added": [],
+   "dropped": [],
+   "kept": 716,
+   "new_share": 0.0,
+   "rowmaps": 716,
+   "used": true,
+   "why_not": null
+  },
+  "ok": true,
+  "records": 714,
+  "ways": 714
  },
  "YY": {
   "changed": false,
