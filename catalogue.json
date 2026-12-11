@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T07:13:48Z",
+ "generated": "2026-12-11T07:50:54Z",
  "attribution": "Map and routing data \u00a9 OpenStreetMap contributors, ODbL. Byways for Bracknell Forest Council, Central Bedfordshire Council, Buckinghamshire Council, Cambridgeshire County Council, Cheshire West and Chester Council, Durham County Council, Derbyshire County Council, Dudley Metropolitan Borough Council, East Sussex County Council, Hertfordshire County Council, Kirklees Council, Lake District National Park Authority, Lancashire County Council, Leeds City Council, Northumberland County Council, Oxfordshire County Council, St Helens Council, Surrey County Council, Wokingham Borough Council, Telford & Wrekin Council, Wiltshire Council and Stockport Metropolitan Borough Council, from the councils' own layers, contain public sector information licensed under the Open Government Licence v3.0. Byways for Cheshire East Council, Devon County Council, Essex County Council and West Berkshire Council come from the councils' own layers, published without a stated licence. Other rights of way in England and Wales contain public sector information licensed under the Open Government Licence v3.0, via rowmaps.com. Contains OS data \u00a9 Crown copyright and database right 2026. Unsurfaced unclassified roads from the highway records of Devon County Council, North Yorkshire Council, Norfolk County Council, Lincolnshire County Council, Northumberland County Council, East Riding of Yorkshire Council, Oxfordshire County Council and Surrey County Council.",
  "baseUrl": "https://lpsd-1.github.io/trailblazer-datasets/",
  "overviews": [
@@ -10,24 +10,16 @@
    "format": "tbmap",
    "label": "Overview",
    "file": "containers/ways-overview.tbmap",
-   "sha256": "ace63a9c83d6100a0ae852b7c44ac040ade13befeae18eb0da41bf1da7074085",
+   "sha256": "2b201fe9f2821ca55fd0d6d0283dbf75913bb5e8d5e6438c01df44a0bc5359b8",
    "bytes": 1552384,
-   "downloadBytes": 678145,
-   "signature": "x9yYn85MZBl69I5Vj8rvPLEWy7VvkjnC0nSt9xY/eAc8iu8rw+sfbhZGkaPx+HCnqbABJySlfGpLVbB5cj3mAw==",
+   "downloadBytes": 678141,
+   "signature": "QpFE4U81fjJ9hdUjfidLBvVCBJA4Kkr+iDA7hBxuKocXxQPj8qzUudCmFQMZRmIEhlIoaLkcIMfYR75Hi1UDAA==",
    "minZoom": 4,
    "featureCount": 8366,
-   "generated": "2026-12-09T17:08:14Z",
-   "waysCut": "2026-12-09T17:08:14Z",
-   "build": "2026-12-09T17:08:14Z",
+   "generated": "2026-12-11T07:47:18Z",
+   "waysCut": "2026-12-11T07:47:18Z",
+   "build": "2026-12-11T07:47:18Z",
    "changesets": [
-    {
-     "from": "2026-12-03T11:52:04Z",
-     "to": "2026-12-04T08:50:40Z",
-     "file": "changes/gb-overview/20261203T115204Z-20261204T085040Z.tbchange",
-     "sha256": "f6301acf103a47f8a61676c3b9b45ab6dcdaf598b276b80f553498350ab2493b",
-     "bytes": 16896,
-     "signature": "EZhfFZ9s5lakIXyVWv8MPA9fDCDL+UJZnJ60PGupFDmWGC9cp83vtVS+Oja8uLTGMS0Hha/rHT9k8rdUQTAGDA=="
-    },
     {
      "from": "2026-12-04T08:50:40Z",
      "to": "2026-12-05T12:22:35Z",
@@ -67,6 +59,14 @@
      "sha256": "db57232e7737a96dcfb9d503a81bac285e0b0f83a28bb076f8822e06c2784853",
      "bytes": 16896,
      "signature": "s0FQMgIeITZ7a3tgiYHoOobFVxP81Ptq3nADBHZmAVeOssfM6On7l33lf9p8Z65XTLj/fEoT7SYbntjSkzxcBg=="
+    },
+    {
+     "from": "2026-12-09T17:08:14Z",
+     "to": "2026-12-11T07:47:18Z",
+     "file": "changes/gb-overview/20261209T170814Z-20261211T074718Z.tbchange",
+     "sha256": "71c2a70bbe030c1543a60c7880cb31cd2709c8c5c9ed7c7957e54c02ff23828c",
+     "bytes": 16896,
+     "signature": "OcHwoxxRx+fxsr1I6HRXpAUOQlQpM7zZKWGmAZlLjScPDIvJ+zUTdaNukI7uZOd5/N30sBgAoIoZLlBZ0+EnDQ=="
     }
    ]
   }
@@ -295,7 +295,7 @@
           "east": 5,
           "north": 50
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/E0_N45.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/E0_N45.rd5",
          "sha256": "d56bd50e79a131b6002b22bed79ef09fb1b00cb8d51e2f134cd8add716901cc4",
          "bytes": 127261650
         },
@@ -323,7 +323,7 @@
           "east": 5,
           "north": 55
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/E0_N50.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/E0_N50.rd5",
          "sha256": "22c11f7fed06e76f08c59489fa17978a7911730d5c2579aafd8754900f6437ca",
          "bytes": 79987990
         },
@@ -783,7 +783,7 @@
           "east": -5,
           "north": 50
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/W10_N45.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/W10_N45.rd5",
          "sha256": "bbadae4466ab6d68dffe1032feb4176a009d3a5db378727e818faff590ea347b",
          "bytes": 144971
         },
@@ -797,7 +797,7 @@
           "east": 0,
           "north": 50
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/W5_N45.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/W5_N45.rd5",
          "sha256": "2797283e62629fd67a87dca442335b4e8885e24a6c54fce3ae509a4cd33921c1",
          "bytes": 64221161
         },
@@ -811,7 +811,7 @@
           "east": 5,
           "north": 50
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/E0_N45.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/E0_N45.rd5",
          "sha256": "d56bd50e79a131b6002b22bed79ef09fb1b00cb8d51e2f134cd8add716901cc4",
          "bytes": 127261650
         },
@@ -839,7 +839,7 @@
           "east": -5,
           "north": 55
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/W10_N50.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/W10_N50.rd5",
          "sha256": "24a799f8b83c33c0e3d8985ce455fb44c2ae110defef1a0911f3d3df3accf987",
          "bytes": 43443931
         },
@@ -853,7 +853,7 @@
           "east": 0,
           "north": 55
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/W5_N50.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/W5_N50.rd5",
          "sha256": "4f4846d1533062fbac15707c7c4c6c969bfe242a8cbd8b9b74b351b690965849",
          "bytes": 139919535
         },
@@ -867,7 +867,7 @@
           "east": 5,
           "north": 55
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/E0_N50.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/E0_N50.rd5",
          "sha256": "22c11f7fed06e76f08c59489fa17978a7911730d5c2579aafd8754900f6437ca",
          "bytes": 79987990
         },
@@ -1341,7 +1341,7 @@
           "east": -5,
           "north": 55
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/W10_N50.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/W10_N50.rd5",
          "sha256": "24a799f8b83c33c0e3d8985ce455fb44c2ae110defef1a0911f3d3df3accf987",
          "bytes": 43443931
         },
@@ -1355,7 +1355,7 @@
           "east": -5,
           "north": 60
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/W10_N55.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/W10_N55.rd5",
          "sha256": "e5afa7ce72743a0bbb1781dbe351c2927149fc81f3bfb1602e8fc81b05a0b03b",
          "bytes": 5554837
         }
@@ -1543,7 +1543,7 @@
           "east": 5,
           "north": 55
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/E0_N50.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/E0_N50.rd5",
          "sha256": "22c11f7fed06e76f08c59489fa17978a7911730d5c2579aafd8754900f6437ca",
          "bytes": 79987990
         },
@@ -1595,7 +1595,7 @@
           "east": 5,
           "north": 60
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/E0_N55.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/E0_N55.rd5",
          "sha256": "d3c11c99d6f33a6f5d46ddcedc9b4cfd4398185fa6ea27751a49e0f24f000bd5",
          "bytes": 40546
         },
@@ -2487,27 +2487,19 @@
          "format": "tbmap",
          "label": "Green lanes and byways - East Anglia",
          "file": "containers/ways-east-anglia.tbmap",
-         "sha256": "b5a909299a62a63092b31f41498661358605535baf1fd72938c1e04d64bf4a01",
+         "sha256": "6c2cb878864d99ab3842908b90cf01919275337bd9e7d0a98f7c5b8001e4fde9",
          "bytes": 10989568,
-         "downloadBytes": 4199977,
-         "signature": "n417qWqEm6mbM2E44y+UwQCY1f8Ggz/ZXHCYmhya+1mu3lz5U3vtcv7SvYDuaLKFIw5qTG3CaH0KuzlpH9U9AA==",
+         "downloadBytes": 4199971,
+         "signature": "7W1mG/z1VeE2PJmyGdEzHvLGs+m+7A+XArJKcvcQ4pUqGIRw6vhbWZEJmvSKAQ4IhUEj/NV+OEk+VsBIzk4VDA==",
          "legacyFile": "packages/ways-east-anglia.tbpack",
          "plainBytes": 3287300,
          "featureCount": 1280,
          "legalBasis": "official",
          "note": "Byways open to all traffic - the lanes you may legally ride. Bridleways and restricted byways are not on this map: it carries only the ways a motor vehicle may use. Where none is shown, this map has not looked - it does not mean there is none on the ground.",
-         "generated": "2026-12-09T17:08:14Z",
-         "waysCut": "2026-12-09T17:08:14Z",
-         "build": "2026-12-09T17:08:14Z",
+         "generated": "2026-12-11T07:47:18Z",
+         "waysCut": "2026-12-11T07:47:18Z",
+         "build": "2026-12-11T07:47:18Z",
          "changesets": [
-          {
-           "from": "2026-12-03T11:52:04Z",
-           "to": "2026-12-04T08:50:40Z",
-           "file": "changes/gb-east-anglia/20261203T115204Z-20261204T085040Z.tbchange",
-           "sha256": "da16fd5d2247efa79cbd91de7e01f18559e606ec7a95b7247b09168d1e2bdc9e",
-           "bytes": 1331200,
-           "signature": "TZEdMoWGTfTADmrUIXZBpJfnez3eT9+nVnnf7t2rB7SCk+Pj2FY0pQ4OqyopSuK1b2nCiR9dFRSwpzax6z/cAw=="
-          },
           {
            "from": "2026-12-04T08:50:40Z",
            "to": "2026-12-05T12:22:35Z",
@@ -2547,6 +2539,14 @@
            "sha256": "29436250c3c36f484cb155d7edcf90a5975030381574ef73c2a8d59d6d6c90ff",
            "bytes": 1331200,
            "signature": "lLvEMDuVJBre0iEHYztc938S+BxUEpHSXoevLlXulGq1QzLbO9kfFI67rXGF5RL6m5o6QjfLli7XJssdsRDmBg=="
+          },
+          {
+           "from": "2026-12-09T17:08:14Z",
+           "to": "2026-12-11T07:47:18Z",
+           "file": "changes/gb-east-anglia/20261209T170814Z-20261211T074718Z.tbchange",
+           "sha256": "4036537060f70da72ba5c1f7973fe6104f9a1632caa482f4549517c0f2328662",
+           "bytes": 1331200,
+           "signature": "2WNwViPnVuzKo2iOSOxyDpp++XzD0Tw3jTVRG2exIHYT/w+V5JzE4t7TwTj0XiVfbtuv8nqTZvOZ7zdVIJLeAg=="
           }
          ]
         },
@@ -2590,25 +2590,17 @@
          "format": "tbmap",
          "label": "Overview",
          "file": "containers/ways-overview.tbmap",
-         "sha256": "ace63a9c83d6100a0ae852b7c44ac040ade13befeae18eb0da41bf1da7074085",
+         "sha256": "2b201fe9f2821ca55fd0d6d0283dbf75913bb5e8d5e6438c01df44a0bc5359b8",
          "bytes": 1552384,
-         "downloadBytes": 678145,
-         "signature": "x9yYn85MZBl69I5Vj8rvPLEWy7VvkjnC0nSt9xY/eAc8iu8rw+sfbhZGkaPx+HCnqbABJySlfGpLVbB5cj3mAw==",
+         "downloadBytes": 678141,
+         "signature": "QpFE4U81fjJ9hdUjfidLBvVCBJA4Kkr+iDA7hBxuKocXxQPj8qzUudCmFQMZRmIEhlIoaLkcIMfYR75Hi1UDAA==",
          "featureCount": 8366,
-         "generated": "2026-12-09T17:08:14Z",
-         "waysCut": "2026-12-09T17:08:14Z",
+         "generated": "2026-12-11T07:47:18Z",
+         "waysCut": "2026-12-11T07:47:18Z",
          "minZoom": 4,
          "legalBasis": "official",
-         "build": "2026-12-09T17:08:14Z",
+         "build": "2026-12-11T07:47:18Z",
          "changesets": [
-          {
-           "from": "2026-12-03T11:52:04Z",
-           "to": "2026-12-04T08:50:40Z",
-           "file": "changes/gb-overview/20261203T115204Z-20261204T085040Z.tbchange",
-           "sha256": "f6301acf103a47f8a61676c3b9b45ab6dcdaf598b276b80f553498350ab2493b",
-           "bytes": 16896,
-           "signature": "EZhfFZ9s5lakIXyVWv8MPA9fDCDL+UJZnJ60PGupFDmWGC9cp83vtVS+Oja8uLTGMS0Hha/rHT9k8rdUQTAGDA=="
-          },
           {
            "from": "2026-12-04T08:50:40Z",
            "to": "2026-12-05T12:22:35Z",
@@ -2648,6 +2640,14 @@
            "sha256": "db57232e7737a96dcfb9d503a81bac285e0b0f83a28bb076f8822e06c2784853",
            "bytes": 16896,
            "signature": "s0FQMgIeITZ7a3tgiYHoOobFVxP81Ptq3nADBHZmAVeOssfM6On7l33lf9p8Z65XTLj/fEoT7SYbntjSkzxcBg=="
+          },
+          {
+           "from": "2026-12-09T17:08:14Z",
+           "to": "2026-12-11T07:47:18Z",
+           "file": "changes/gb-overview/20261209T170814Z-20261211T074718Z.tbchange",
+           "sha256": "71c2a70bbe030c1543a60c7880cb31cd2709c8c5c9ed7c7957e54c02ff23828c",
+           "bytes": 16896,
+           "signature": "OcHwoxxRx+fxsr1I6HRXpAUOQlQpM7zZKWGmAZlLjScPDIvJ+zUTdaNukI7uZOd5/N30sBgAoIoZLlBZ0+EnDQ=="
           }
          ]
         }
@@ -2669,27 +2669,19 @@
          "format": "tbmap",
          "label": "Green lanes and byways - Midlands",
          "file": "containers/ways-midlands.tbmap",
-         "sha256": "9484f431a92c52ac856accfe28caa8dfbca9c367fec17eff1ecb092c2c2c4f2e",
+         "sha256": "3f01a22fc7a93af493fb714e42b3b8ee94bd5b4bdfd7272184d78f18fd4b7cde",
          "bytes": 21778432,
          "downloadBytes": 8611980,
-         "signature": "1dHVMtBW6ff054i001GEa5AX4Yo4JBuHkfLakjsYAL9ZYbEdXxDHZc4nLI1aOIUkKo0Cyef4lF0F9+Tf8XPnAg==",
+         "signature": "lGoXJicZkgkRvhEpKkfecctb9Eo/j25E6m9Nl8FV5c/RoZaLuRupY6kV44KiCu9YGTvbDS8ixfmveaJIR6ozCw==",
          "legacyFile": "packages/ways-midlands.tbpack",
          "plainBytes": 2916858,
          "featureCount": 1772,
          "legalBasis": "official",
          "note": "Byways open to all traffic - the lanes you may legally ride. Bridleways and restricted byways are not on this map: it carries only the ways a motor vehicle may use. Where none is shown, this map has not looked - it does not mean there is none on the ground.",
-         "generated": "2026-12-09T17:08:14Z",
-         "waysCut": "2026-12-09T17:08:14Z",
-         "build": "2026-12-09T17:08:14Z",
+         "generated": "2026-12-11T07:47:18Z",
+         "waysCut": "2026-12-11T07:47:18Z",
+         "build": "2026-12-11T07:47:18Z",
          "changesets": [
-          {
-           "from": "2026-12-03T11:52:04Z",
-           "to": "2026-12-04T08:50:40Z",
-           "file": "changes/gb-midlands/20261203T115204Z-20261204T085040Z.tbchange",
-           "sha256": "96d3b6a5bd650daa87521aa144dfa77a8f94067d8af3666580925313111839e2",
-           "bytes": 1294336,
-           "signature": "LiTSFqwiKYcKT6PN4B+xjBR4eVpgJ/SkP0odBS4iV/fMFjKEtEMJAQj5FZRmnEPjA2wTOAlM7KM9tlu+qIq/Dg=="
-          },
           {
            "from": "2026-12-04T08:50:40Z",
            "to": "2026-12-05T12:22:35Z",
@@ -2729,6 +2721,14 @@
            "sha256": "d3fef3c7ddb71e2d60a153e005d17e329e9d3f5f8835fd504ebc75aa80382e10",
            "bytes": 1294336,
            "signature": "go0feIxtYjlOr6ODiy8DzmdJdJRHilaxMKGCFPwrKT0vBWL4JPb2tdnPTK2AnNxmdvoYlie1SFuypy9cXoORDg=="
+          },
+          {
+           "from": "2026-12-09T17:08:14Z",
+           "to": "2026-12-11T07:47:18Z",
+           "file": "changes/gb-midlands/20261209T170814Z-20261211T074718Z.tbchange",
+           "sha256": "94ef3ee351774d05ef567ec553ece44e1dc5c535fee9c613c80aa942a60e9fca",
+           "bytes": 1294336,
+           "signature": "AjhntEB7wAlfgRderKJCxlB2vLm2L7u3xVxrbvYaXcr7YRm7uC9qLizCBclkN/krVXPadHksOBHXSOmdkWIbCA=="
           }
          ]
         },
@@ -2772,25 +2772,17 @@
          "format": "tbmap",
          "label": "Overview",
          "file": "containers/ways-overview.tbmap",
-         "sha256": "ace63a9c83d6100a0ae852b7c44ac040ade13befeae18eb0da41bf1da7074085",
+         "sha256": "2b201fe9f2821ca55fd0d6d0283dbf75913bb5e8d5e6438c01df44a0bc5359b8",
          "bytes": 1552384,
-         "downloadBytes": 678145,
-         "signature": "x9yYn85MZBl69I5Vj8rvPLEWy7VvkjnC0nSt9xY/eAc8iu8rw+sfbhZGkaPx+HCnqbABJySlfGpLVbB5cj3mAw==",
+         "downloadBytes": 678141,
+         "signature": "QpFE4U81fjJ9hdUjfidLBvVCBJA4Kkr+iDA7hBxuKocXxQPj8qzUudCmFQMZRmIEhlIoaLkcIMfYR75Hi1UDAA==",
          "featureCount": 8366,
-         "generated": "2026-12-09T17:08:14Z",
-         "waysCut": "2026-12-09T17:08:14Z",
+         "generated": "2026-12-11T07:47:18Z",
+         "waysCut": "2026-12-11T07:47:18Z",
          "minZoom": 4,
          "legalBasis": "official",
-         "build": "2026-12-09T17:08:14Z",
+         "build": "2026-12-11T07:47:18Z",
          "changesets": [
-          {
-           "from": "2026-12-03T11:52:04Z",
-           "to": "2026-12-04T08:50:40Z",
-           "file": "changes/gb-overview/20261203T115204Z-20261204T085040Z.tbchange",
-           "sha256": "f6301acf103a47f8a61676c3b9b45ab6dcdaf598b276b80f553498350ab2493b",
-           "bytes": 16896,
-           "signature": "EZhfFZ9s5lakIXyVWv8MPA9fDCDL+UJZnJ60PGupFDmWGC9cp83vtVS+Oja8uLTGMS0Hha/rHT9k8rdUQTAGDA=="
-          },
           {
            "from": "2026-12-04T08:50:40Z",
            "to": "2026-12-05T12:22:35Z",
@@ -2830,6 +2822,14 @@
            "sha256": "db57232e7737a96dcfb9d503a81bac285e0b0f83a28bb076f8822e06c2784853",
            "bytes": 16896,
            "signature": "s0FQMgIeITZ7a3tgiYHoOobFVxP81Ptq3nADBHZmAVeOssfM6On7l33lf9p8Z65XTLj/fEoT7SYbntjSkzxcBg=="
+          },
+          {
+           "from": "2026-12-09T17:08:14Z",
+           "to": "2026-12-11T07:47:18Z",
+           "file": "changes/gb-overview/20261209T170814Z-20261211T074718Z.tbchange",
+           "sha256": "71c2a70bbe030c1543a60c7880cb31cd2709c8c5c9ed7c7957e54c02ff23828c",
+           "bytes": 16896,
+           "signature": "OcHwoxxRx+fxsr1I6HRXpAUOQlQpM7zZKWGmAZlLjScPDIvJ+zUTdaNukI7uZOd5/N30sBgAoIoZLlBZ0+EnDQ=="
           }
          ]
         }
@@ -2946,25 +2946,17 @@
          "format": "tbmap",
          "label": "Overview",
          "file": "containers/ways-overview.tbmap",
-         "sha256": "ace63a9c83d6100a0ae852b7c44ac040ade13befeae18eb0da41bf1da7074085",
+         "sha256": "2b201fe9f2821ca55fd0d6d0283dbf75913bb5e8d5e6438c01df44a0bc5359b8",
          "bytes": 1552384,
-         "downloadBytes": 678145,
-         "signature": "x9yYn85MZBl69I5Vj8rvPLEWy7VvkjnC0nSt9xY/eAc8iu8rw+sfbhZGkaPx+HCnqbABJySlfGpLVbB5cj3mAw==",
+         "downloadBytes": 678141,
+         "signature": "QpFE4U81fjJ9hdUjfidLBvVCBJA4Kkr+iDA7hBxuKocXxQPj8qzUudCmFQMZRmIEhlIoaLkcIMfYR75Hi1UDAA==",
          "featureCount": 8366,
-         "generated": "2026-12-09T17:08:14Z",
-         "waysCut": "2026-12-09T17:08:14Z",
+         "generated": "2026-12-11T07:47:18Z",
+         "waysCut": "2026-12-11T07:47:18Z",
          "minZoom": 4,
          "legalBasis": "official",
-         "build": "2026-12-09T17:08:14Z",
+         "build": "2026-12-11T07:47:18Z",
          "changesets": [
-          {
-           "from": "2026-12-03T11:52:04Z",
-           "to": "2026-12-04T08:50:40Z",
-           "file": "changes/gb-overview/20261203T115204Z-20261204T085040Z.tbchange",
-           "sha256": "f6301acf103a47f8a61676c3b9b45ab6dcdaf598b276b80f553498350ab2493b",
-           "bytes": 16896,
-           "signature": "EZhfFZ9s5lakIXyVWv8MPA9fDCDL+UJZnJ60PGupFDmWGC9cp83vtVS+Oja8uLTGMS0Hha/rHT9k8rdUQTAGDA=="
-          },
           {
            "from": "2026-12-04T08:50:40Z",
            "to": "2026-12-05T12:22:35Z",
@@ -3004,6 +2996,14 @@
            "sha256": "db57232e7737a96dcfb9d503a81bac285e0b0f83a28bb076f8822e06c2784853",
            "bytes": 16896,
            "signature": "s0FQMgIeITZ7a3tgiYHoOobFVxP81Ptq3nADBHZmAVeOssfM6On7l33lf9p8Z65XTLj/fEoT7SYbntjSkzxcBg=="
+          },
+          {
+           "from": "2026-12-09T17:08:14Z",
+           "to": "2026-12-11T07:47:18Z",
+           "file": "changes/gb-overview/20261209T170814Z-20261211T074718Z.tbchange",
+           "sha256": "71c2a70bbe030c1543a60c7880cb31cd2709c8c5c9ed7c7957e54c02ff23828c",
+           "bytes": 16896,
+           "signature": "OcHwoxxRx+fxsr1I6HRXpAUOQlQpM7zZKWGmAZlLjScPDIvJ+zUTdaNukI7uZOd5/N30sBgAoIoZLlBZ0+EnDQ=="
           }
          ]
         }
@@ -3112,25 +3112,17 @@
          "format": "tbmap",
          "label": "Overview",
          "file": "containers/ways-overview.tbmap",
-         "sha256": "ace63a9c83d6100a0ae852b7c44ac040ade13befeae18eb0da41bf1da7074085",
+         "sha256": "2b201fe9f2821ca55fd0d6d0283dbf75913bb5e8d5e6438c01df44a0bc5359b8",
          "bytes": 1552384,
-         "downloadBytes": 678145,
-         "signature": "x9yYn85MZBl69I5Vj8rvPLEWy7VvkjnC0nSt9xY/eAc8iu8rw+sfbhZGkaPx+HCnqbABJySlfGpLVbB5cj3mAw==",
+         "downloadBytes": 678141,
+         "signature": "QpFE4U81fjJ9hdUjfidLBvVCBJA4Kkr+iDA7hBxuKocXxQPj8qzUudCmFQMZRmIEhlIoaLkcIMfYR75Hi1UDAA==",
          "featureCount": 8366,
-         "generated": "2026-12-09T17:08:14Z",
-         "waysCut": "2026-12-09T17:08:14Z",
+         "generated": "2026-12-11T07:47:18Z",
+         "waysCut": "2026-12-11T07:47:18Z",
          "minZoom": 4,
          "legalBasis": "official",
-         "build": "2026-12-09T17:08:14Z",
+         "build": "2026-12-11T07:47:18Z",
          "changesets": [
-          {
-           "from": "2026-12-03T11:52:04Z",
-           "to": "2026-12-04T08:50:40Z",
-           "file": "changes/gb-overview/20261203T115204Z-20261204T085040Z.tbchange",
-           "sha256": "f6301acf103a47f8a61676c3b9b45ab6dcdaf598b276b80f553498350ab2493b",
-           "bytes": 16896,
-           "signature": "EZhfFZ9s5lakIXyVWv8MPA9fDCDL+UJZnJ60PGupFDmWGC9cp83vtVS+Oja8uLTGMS0Hha/rHT9k8rdUQTAGDA=="
-          },
           {
            "from": "2026-12-04T08:50:40Z",
            "to": "2026-12-05T12:22:35Z",
@@ -3170,6 +3162,14 @@
            "sha256": "db57232e7737a96dcfb9d503a81bac285e0b0f83a28bb076f8822e06c2784853",
            "bytes": 16896,
            "signature": "s0FQMgIeITZ7a3tgiYHoOobFVxP81Ptq3nADBHZmAVeOssfM6On7l33lf9p8Z65XTLj/fEoT7SYbntjSkzxcBg=="
+          },
+          {
+           "from": "2026-12-09T17:08:14Z",
+           "to": "2026-12-11T07:47:18Z",
+           "file": "changes/gb-overview/20261209T170814Z-20261211T074718Z.tbchange",
+           "sha256": "71c2a70bbe030c1543a60c7880cb31cd2709c8c5c9ed7c7957e54c02ff23828c",
+           "bytes": 16896,
+           "signature": "OcHwoxxRx+fxsr1I6HRXpAUOQlQpM7zZKWGmAZlLjScPDIvJ+zUTdaNukI7uZOd5/N30sBgAoIoZLlBZ0+EnDQ=="
           }
          ]
         }
@@ -3191,27 +3191,19 @@
          "format": "tbmap",
          "label": "Green lanes and byways - The North",
          "file": "containers/ways-north.tbmap",
-         "sha256": "f26e0d367859a727f4eb3e9dc76425cb984aba09f016d6cf4286468a4ff874fc",
+         "sha256": "85472fe6fb690b37909d76e22e51d68da4be0e5bcf601c76bf435ec4727be141",
          "bytes": 22515712,
-         "downloadBytes": 8749629,
-         "signature": "sVoVAA6zx1pYk5Gra0tA/Jx7DFr4dAcNnHARmp8G8kNsfO5I4AwnH5Z4DHJnTxlUwj/f6haN6xIVqYJq5kTsDA==",
+         "downloadBytes": 8749604,
+         "signature": "7OtRDAvV/O3eDst0dzFUyM4XRDH4vR7iyEf8913oDIkWWq2vqFPaeNWVmJDddivIWPodFdUlB9UrcazPFsIuDg==",
          "legacyFile": "packages/ways-north.tbpack",
          "plainBytes": 3734896,
          "featureCount": 1460,
          "legalBasis": "official",
          "note": "Byways open to all traffic - the lanes you may legally ride. Bridleways and restricted byways are not on this map: it carries only the ways a motor vehicle may use. Where none is shown, this map has not looked - it does not mean there is none on the ground.",
-         "generated": "2026-12-09T17:08:14Z",
-         "waysCut": "2026-12-09T17:08:14Z",
-         "build": "2026-12-09T17:08:14Z",
+         "generated": "2026-12-11T07:47:18Z",
+         "waysCut": "2026-12-11T07:47:18Z",
+         "build": "2026-12-11T07:47:18Z",
          "changesets": [
-          {
-           "from": "2026-12-03T11:52:04Z",
-           "to": "2026-12-04T08:50:40Z",
-           "file": "changes/gb-north/20261203T115204Z-20261204T085040Z.tbchange",
-           "sha256": "58df4e27946634fe5186ad60f7806e06134d2bb83002eb8ff984a16b6e9de65b",
-           "bytes": 1634304,
-           "signature": "++ej3AoeDb3Zf89j5E7EVJM5L+VPZY7G9ppD0aVJGmNVtOjESbMpNAA/L4mNrkLRACi4aS31FSsOs7ADRz+YDw=="
-          },
           {
            "from": "2026-12-04T08:50:40Z",
            "to": "2026-12-05T12:22:35Z",
@@ -3251,6 +3243,14 @@
            "sha256": "589bdc1179ae3f7927876153cb2cf012948fb555639a9d457bde272dfa790515",
            "bytes": 1634304,
            "signature": "PnPav7QQHWZiEoC0p1JV41zqwfW2uHBnxqLlJJyOwMfA0p65i2ud6+Uvu0gRJYFMFuN8N1F5jQeticrr5DWcAg=="
+          },
+          {
+           "from": "2026-12-09T17:08:14Z",
+           "to": "2026-12-11T07:47:18Z",
+           "file": "changes/gb-north/20261209T170814Z-20261211T074718Z.tbchange",
+           "sha256": "992e12db44fde51fc89566bd901c72d270e503bd635b9cf37a2d96fdb99fa108",
+           "bytes": 1638400,
+           "signature": "0ToVihFUXP57m3XXdDiOaKKTsLkVO3w1cBeimIX29DHdfZfOXoOCaegzwAmqmQ4vRm3Nq3z1iqsuNrV39JS3Dg=="
           }
          ]
         },
@@ -3294,25 +3294,17 @@
          "format": "tbmap",
          "label": "Overview",
          "file": "containers/ways-overview.tbmap",
-         "sha256": "ace63a9c83d6100a0ae852b7c44ac040ade13befeae18eb0da41bf1da7074085",
+         "sha256": "2b201fe9f2821ca55fd0d6d0283dbf75913bb5e8d5e6438c01df44a0bc5359b8",
          "bytes": 1552384,
-         "downloadBytes": 678145,
-         "signature": "x9yYn85MZBl69I5Vj8rvPLEWy7VvkjnC0nSt9xY/eAc8iu8rw+sfbhZGkaPx+HCnqbABJySlfGpLVbB5cj3mAw==",
+         "downloadBytes": 678141,
+         "signature": "QpFE4U81fjJ9hdUjfidLBvVCBJA4Kkr+iDA7hBxuKocXxQPj8qzUudCmFQMZRmIEhlIoaLkcIMfYR75Hi1UDAA==",
          "featureCount": 8366,
-         "generated": "2026-12-09T17:08:14Z",
-         "waysCut": "2026-12-09T17:08:14Z",
+         "generated": "2026-12-11T07:47:18Z",
+         "waysCut": "2026-12-11T07:47:18Z",
          "minZoom": 4,
          "legalBasis": "official",
-         "build": "2026-12-09T17:08:14Z",
+         "build": "2026-12-11T07:47:18Z",
          "changesets": [
-          {
-           "from": "2026-12-03T11:52:04Z",
-           "to": "2026-12-04T08:50:40Z",
-           "file": "changes/gb-overview/20261203T115204Z-20261204T085040Z.tbchange",
-           "sha256": "f6301acf103a47f8a61676c3b9b45ab6dcdaf598b276b80f553498350ab2493b",
-           "bytes": 16896,
-           "signature": "EZhfFZ9s5lakIXyVWv8MPA9fDCDL+UJZnJ60PGupFDmWGC9cp83vtVS+Oja8uLTGMS0Hha/rHT9k8rdUQTAGDA=="
-          },
           {
            "from": "2026-12-04T08:50:40Z",
            "to": "2026-12-05T12:22:35Z",
@@ -3352,6 +3344,14 @@
            "sha256": "db57232e7737a96dcfb9d503a81bac285e0b0f83a28bb076f8822e06c2784853",
            "bytes": 16896,
            "signature": "s0FQMgIeITZ7a3tgiYHoOobFVxP81Ptq3nADBHZmAVeOssfM6On7l33lf9p8Z65XTLj/fEoT7SYbntjSkzxcBg=="
+          },
+          {
+           "from": "2026-12-09T17:08:14Z",
+           "to": "2026-12-11T07:47:18Z",
+           "file": "changes/gb-overview/20261209T170814Z-20261211T074718Z.tbchange",
+           "sha256": "71c2a70bbe030c1543a60c7880cb31cd2709c8c5c9ed7c7957e54c02ff23828c",
+           "bytes": 16896,
+           "signature": "OcHwoxxRx+fxsr1I6HRXpAUOQlQpM7zZKWGmAZlLjScPDIvJ+zUTdaNukI7uZOd5/N30sBgAoIoZLlBZ0+EnDQ=="
           }
          ]
         }
@@ -3476,25 +3476,17 @@
          "format": "tbmap",
          "label": "Overview",
          "file": "containers/ways-overview.tbmap",
-         "sha256": "ace63a9c83d6100a0ae852b7c44ac040ade13befeae18eb0da41bf1da7074085",
+         "sha256": "2b201fe9f2821ca55fd0d6d0283dbf75913bb5e8d5e6438c01df44a0bc5359b8",
          "bytes": 1552384,
-         "downloadBytes": 678145,
-         "signature": "x9yYn85MZBl69I5Vj8rvPLEWy7VvkjnC0nSt9xY/eAc8iu8rw+sfbhZGkaPx+HCnqbABJySlfGpLVbB5cj3mAw==",
+         "downloadBytes": 678141,
+         "signature": "QpFE4U81fjJ9hdUjfidLBvVCBJA4Kkr+iDA7hBxuKocXxQPj8qzUudCmFQMZRmIEhlIoaLkcIMfYR75Hi1UDAA==",
          "featureCount": 8366,
-         "generated": "2026-12-09T17:08:14Z",
-         "waysCut": "2026-12-09T17:08:14Z",
+         "generated": "2026-12-11T07:47:18Z",
+         "waysCut": "2026-12-11T07:47:18Z",
          "minZoom": 4,
          "legalBasis": "official",
-         "build": "2026-12-09T17:08:14Z",
+         "build": "2026-12-11T07:47:18Z",
          "changesets": [
-          {
-           "from": "2026-12-03T11:52:04Z",
-           "to": "2026-12-04T08:50:40Z",
-           "file": "changes/gb-overview/20261203T115204Z-20261204T085040Z.tbchange",
-           "sha256": "f6301acf103a47f8a61676c3b9b45ab6dcdaf598b276b80f553498350ab2493b",
-           "bytes": 16896,
-           "signature": "EZhfFZ9s5lakIXyVWv8MPA9fDCDL+UJZnJ60PGupFDmWGC9cp83vtVS+Oja8uLTGMS0Hha/rHT9k8rdUQTAGDA=="
-          },
           {
            "from": "2026-12-04T08:50:40Z",
            "to": "2026-12-05T12:22:35Z",
@@ -3534,6 +3526,14 @@
            "sha256": "db57232e7737a96dcfb9d503a81bac285e0b0f83a28bb076f8822e06c2784853",
            "bytes": 16896,
            "signature": "s0FQMgIeITZ7a3tgiYHoOobFVxP81Ptq3nADBHZmAVeOssfM6On7l33lf9p8Z65XTLj/fEoT7SYbntjSkzxcBg=="
+          },
+          {
+           "from": "2026-12-09T17:08:14Z",
+           "to": "2026-12-11T07:47:18Z",
+           "file": "changes/gb-overview/20261209T170814Z-20261211T074718Z.tbchange",
+           "sha256": "71c2a70bbe030c1543a60c7880cb31cd2709c8c5c9ed7c7957e54c02ff23828c",
+           "bytes": 16896,
+           "signature": "OcHwoxxRx+fxsr1I6HRXpAUOQlQpM7zZKWGmAZlLjScPDIvJ+zUTdaNukI7uZOd5/N30sBgAoIoZLlBZ0+EnDQ=="
           }
          ]
         }
@@ -3559,7 +3559,7 @@
           "east": -5,
           "north": 55
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/W10_N50.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/W10_N50.rd5",
          "sha256": "24a799f8b83c33c0e3d8985ce455fb44c2ae110defef1a0911f3d3df3accf987",
          "bytes": 43443931
         },
@@ -3573,7 +3573,7 @@
           "east": 0,
           "north": 55
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/W5_N50.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/W5_N50.rd5",
          "sha256": "4f4846d1533062fbac15707c7c4c6c969bfe242a8cbd8b9b74b351b690965849",
          "bytes": 139919535
         },
@@ -3587,7 +3587,7 @@
           "east": 5,
           "north": 55
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/E0_N50.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/E0_N50.rd5",
          "sha256": "22c11f7fed06e76f08c59489fa17978a7911730d5c2579aafd8754900f6437ca",
          "bytes": 79987990
         },
@@ -3601,7 +3601,7 @@
           "east": -5,
           "north": 60
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/W10_N55.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/W10_N55.rd5",
          "sha256": "e5afa7ce72743a0bbb1781dbe351c2927149fc81f3bfb1602e8fc81b05a0b03b",
          "bytes": 5554837
         },
@@ -3615,7 +3615,7 @@
           "east": 0,
           "north": 60
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/W5_N55.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/W5_N55.rd5",
          "sha256": "0b71766deb093e5ec7c5afc4bbf7e2df521301d4863d263857f8df7eeb919427",
          "bytes": 26513643
         },
@@ -3629,7 +3629,7 @@
           "east": 5,
           "north": 60
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/E0_N55.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/E0_N55.rd5",
          "sha256": "d3c11c99d6f33a6f5d46ddcedc9b4cfd4398185fa6ea27751a49e0f24f000bd5",
          "bytes": 40546
         },
