@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-12T07:13:14Z",
+ "generated": "2026-12-12T17:05:46Z",
  "datasets": [
   {
    "id": "lanes",
@@ -17,9 +17,9 @@
    "name": "Traffic orders and closures",
    "what": "Legal orders and closures on the lanes, from the Department for Transport's D-TRO service and councils' own notices",
    "schedule": "Every 6 hours",
-   "last_run": "2026-12-12T01:39:29Z",
+   "last_run": "2026-12-12T17:01:33Z",
    "result": "ok",
-   "last_ok": "2026-12-12T01:39:29Z",
+   "last_ok": "2026-12-12T17:01:33Z",
    "data_as_of": "2026-12-12"
   },
   {
@@ -379,9 +379,15 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 0,
-   "dtro": "Not on D-TRO yet",
-   "sources": [],
+   "dtro_records": 2,
+   "dtro": "Publishes to D-TRO",
+   "sources": [
+    {
+     "what": "Traffic orders",
+     "from": "London Borough of Brent, via the Department for Transport's D-TRO service",
+     "as_of": null
+    }
+   ],
    "honours": [],
    "activity": []
   },
@@ -543,7 +549,7 @@
    "kind": "council",
    "byways": 385,
    "unsurfaced_roads": 0,
-   "dtro_records": 5913,
+   "dtro_records": 5912,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -875,7 +881,7 @@
    "kind": "council",
    "byways": 12,
    "unsurfaced_roads": 0,
-   "dtro_records": 1773,
+   "dtro_records": 1772,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1671,7 +1677,7 @@
    "kind": "council",
    "byways": 14,
    "unsurfaced_roads": 0,
-   "dtro_records": 2197,
+   "dtro_records": 2196,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1825,7 +1831,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 1433,
+   "dtro_records": 1434,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2264,7 +2270,7 @@
    "kind": "council",
    "byways": 218,
    "unsurfaced_roads": 41,
-   "dtro_records": 763,
+   "dtro_records": 764,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2508,7 +2514,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 833,
+   "dtro_records": 836,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -3089,7 +3095,7 @@
    "kind": "council",
    "byways": 1,
    "unsurfaced_roads": 0,
-   "dtro_records": 426,
+   "dtro_records": 427,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -3418,7 +3424,7 @@
    "kind": "council",
    "byways": 602,
    "unsurfaced_roads": 0,
-   "dtro_records": 4250,
+   "dtro_records": 4249,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -3521,7 +3527,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 791,
+   "dtro_records": 790,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
