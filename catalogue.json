@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-14T01:18:21Z",
+ "generated": "2026-12-14T01:26:55Z",
  "attribution": "Map and routing data \u00a9 OpenStreetMap contributors, ODbL. Byways for Bracknell Forest Council, Central Bedfordshire Council, Buckinghamshire Council, Cambridgeshire County Council, Cheshire West and Chester Council, Durham County Council, Derbyshire County Council, Dudley Metropolitan Borough Council, East Sussex County Council, Hertfordshire County Council, Kirklees Council, Lake District National Park Authority, Lancashire County Council, Leeds City Council, Northumberland County Council, Oxfordshire County Council, St Helens Council, Surrey County Council, Wokingham Borough Council, Telford & Wrekin Council, Wiltshire Council and Stockport Metropolitan Borough Council, from the councils' own layers, contain public sector information licensed under the Open Government Licence v3.0. Byways for Cheshire East Council, Devon County Council, Essex County Council and West Berkshire Council come from the councils' own layers, published without a stated licence. Other rights of way in England and Wales contain public sector information licensed under the Open Government Licence v3.0, via rowmaps.com. Contains OS data \u00a9 Crown copyright and database right 2026. Unsurfaced unclassified roads from the highway records of Devon County Council, North Yorkshire Council, Norfolk County Council, Lincolnshire County Council, Northumberland County Council, East Riding of Yorkshire Council, Oxfordshire County Council and Surrey County Council.",
  "baseUrl": "https://lpsd-1.github.io/trailblazer-datasets/",
  "overviews": [
@@ -81,108 +81,108 @@
     "kind": "wet",
     "region": "east-anglia",
     "file": "https://lpsd-1.github.io/trailblazer-datasets/published/wet/east-anglia.json",
-    "sha256": "e8f16792dbcec1fd05d26c3cf7b56975d10b7b32d8264bdd00ac2f843bdd79b7",
-    "bytes": 28049,
-    "asOf": "2026-12-13T09:18:03Z"
+    "sha256": "088745734e7274fe8777f1b159bac84b9d08584e96e1bd8c24f24d898aa88907",
+    "bytes": 26890,
+    "asOf": "2026-12-14T01:18:53Z"
    },
    {
     "id": "gb-midlands-wet",
     "kind": "wet",
     "region": "midlands",
     "file": "https://lpsd-1.github.io/trailblazer-datasets/published/wet/midlands.json",
-    "sha256": "9edf9defb092837f22de1d24d650de2e665138f16d78f1b31edac526ede0ff97",
-    "bytes": 44127,
-    "asOf": "2026-12-13T09:18:03Z"
+    "sha256": "f4a1becca2db23cc8867210eaefb40a56fdc840f8d9f72d56eb0ea038e447600",
+    "bytes": 42540,
+    "asOf": "2026-12-14T01:18:53Z"
    },
    {
     "id": "gb-north-wet",
     "kind": "wet",
     "region": "north",
     "file": "https://lpsd-1.github.io/trailblazer-datasets/published/wet/north.json",
-    "sha256": "c7026cd7a00dd71b349ed89ac895391b939bdf2e8a7484da8bbe5340c2e1d5de",
-    "bytes": 40361,
-    "asOf": "2026-12-13T09:18:03Z"
+    "sha256": "1c145e44efa669acec7ba2ecd318fe759729decc4385a612785165e3d0adba14",
+    "bytes": 39809,
+    "asOf": "2026-12-14T01:18:53Z"
    },
    {
     "id": "gb-south-east-wet",
     "kind": "wet",
     "region": "south-east",
     "file": "https://lpsd-1.github.io/trailblazer-datasets/published/wet/south-east.json",
-    "sha256": "7c5c90049db1010698d0b14e88be8eb48c5771dd1a8ec40b2030165005fb0f67",
-    "bytes": 38501,
-    "asOf": "2026-12-13T09:18:03Z"
+    "sha256": "568a680b5ba146da43c1b6dd24e049b5d10936e2c5f71327a626a7d054bee040",
+    "bytes": 36813,
+    "asOf": "2026-12-14T01:18:53Z"
    },
    {
     "id": "gb-south-west-wet",
     "kind": "wet",
     "region": "south-west",
     "file": "https://lpsd-1.github.io/trailblazer-datasets/published/wet/south-west.json",
-    "sha256": "6b555b559733b387ea38cabefe521c750173989b06c849e5d91886b0004ae636",
-    "bytes": 26033,
-    "asOf": "2026-12-13T09:18:03Z"
+    "sha256": "5e627a1883604d2c6e25f4182f8fd3836f6d4d9fa6f8bf7c14a7f79032552101",
+    "bytes": 24528,
+    "asOf": "2026-12-14T01:18:53Z"
    },
    {
     "id": "gb-wales-wet",
     "kind": "wet",
     "region": "wales",
     "file": "https://lpsd-1.github.io/trailblazer-datasets/published/wet/wales.json",
-    "sha256": "e12139e9887e3b7e0c734c19b7b6ffef8d5c391e65b1c905f5b8a79577657922",
-    "bytes": 14145,
-    "asOf": "2026-12-13T09:18:03Z"
+    "sha256": "c8d054f0126f60a2ee3d3efe5340634e678daa592c941803bd7abe7d5c400144",
+    "bytes": 13558,
+    "asOf": "2026-12-14T01:18:53Z"
    },
    {
     "id": "gb-east-anglia-rivers",
     "kind": "rivers",
     "region": "east-anglia",
     "file": "https://lpsd-1.github.io/trailblazer-datasets/published/rivers/east-anglia.json",
-    "sha256": "2671f0e99fba392d66f1a5ed1dac49af84d7e21ab4a3cf10bed3e46699a81486",
-    "bytes": 3645,
-    "asOf": "2026-12-13T09:24:34Z"
+    "sha256": "8a46e94b14b22d4fc61f9c2d8a630e089601eb4fe8f120c98e21a0d09edf6bc4",
+    "bytes": 3644,
+    "asOf": "2026-12-14T01:22:37Z"
    },
    {
     "id": "gb-midlands-rivers",
     "kind": "rivers",
     "region": "midlands",
     "file": "https://lpsd-1.github.io/trailblazer-datasets/published/rivers/midlands.json",
-    "sha256": "ee043e560985059310509435a400c7237eec2a7a84403970650c0006a8f08a08",
-    "bytes": 5678,
-    "asOf": "2026-12-13T09:24:34Z"
+    "sha256": "f6a0a9718b7a5803c3a134cfcf1c4006b6c7c994069912457eb098b05a25d939",
+    "bytes": 5681,
+    "asOf": "2026-12-14T01:22:37Z"
    },
    {
     "id": "gb-north-rivers",
     "kind": "rivers",
     "region": "north",
     "file": "https://lpsd-1.github.io/trailblazer-datasets/published/rivers/north.json",
-    "sha256": "add9b0ef54a6947f76a44a82d1ffce1357497b7756afdd68679458489afb79dc",
-    "bytes": 9143,
-    "asOf": "2026-12-13T09:24:34Z"
+    "sha256": "2a0657e8168c2f382ae0311a7a481ea57bf6873a6c9eb8b765e3f72dad977c45",
+    "bytes": 9142,
+    "asOf": "2026-12-14T01:22:37Z"
    },
    {
     "id": "gb-south-east-rivers",
     "kind": "rivers",
     "region": "south-east",
     "file": "https://lpsd-1.github.io/trailblazer-datasets/published/rivers/south-east.json",
-    "sha256": "b7c70c38bdfb49097ceaf0ee34d5172a995865a1d87665006d44757b1b88f3f8",
-    "bytes": 5368,
-    "asOf": "2026-12-13T09:24:34Z"
+    "sha256": "a5c283aa46d7090b9799f600409cf269ec336d7280e848da92e03c6fe1dd3e8e",
+    "bytes": 5363,
+    "asOf": "2026-12-14T01:22:37Z"
    },
    {
     "id": "gb-south-west-rivers",
     "kind": "rivers",
     "region": "south-west",
     "file": "https://lpsd-1.github.io/trailblazer-datasets/published/rivers/south-west.json",
-    "sha256": "53f6fe432ee364ea13868971a56d8f2f34330e77120cac0f6b131356de1e4041",
-    "bytes": 3272,
-    "asOf": "2026-12-13T09:24:34Z"
+    "sha256": "e3fea5dfb0eff7d626bfd1de6b2a93ffd6b3b40c24e80c8c2a065c423e72e8d6",
+    "bytes": 3275,
+    "asOf": "2026-12-14T01:22:37Z"
    },
    {
     "id": "gb-wales-rivers",
     "kind": "rivers",
     "region": "wales",
     "file": "https://lpsd-1.github.io/trailblazer-datasets/published/rivers/wales.json",
-    "sha256": "8e3e2df732530c5468b886333f4a76a00659273efeeea4f057aa13c3c781ce12",
-    "bytes": 2403,
-    "asOf": "2026-12-13T09:24:34Z"
+    "sha256": "0004cee3287e3978504811e51ae8e8fa17ff7f57f424cf99d8b77d46335b4d23",
+    "bytes": 2404,
+    "asOf": "2026-12-14T01:22:37Z"
    }
   ]
  },
