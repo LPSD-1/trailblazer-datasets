@@ -1,20 +1,20 @@
 {
- "as_of": "2026-12-19T00:53:13Z",
+ "as_of": "2026-12-19T09:37:49Z",
  "licence": "Environment Agency flood-monitoring data, OGL v3",
  "region": "south-west",
  "schema": 1,
  "stale_after_h": 6,
  "stations": {
   "0155TH": {
-   "at": "2026-12-19T00:30:00Z",
-   "m": 1.16,
+   "at": "2026-12-19T09:15:00Z",
+   "m": 1.227,
    "state": "normal",
    "typical_high_m": 1.311,
    "typical_low_m": 0.0,
-   "vs_typical_high_m": -0.151
+   "vs_typical_high_m": -0.084
   },
   "2204TH": {
-   "at": "2026-12-19T00:30:00Z",
+   "at": "2026-12-19T09:15:00Z",
    "m": -0.07,
    "state": "below",
    "typical_high_m": 1.105,
@@ -22,36 +22,36 @@
    "vs_typical_high_m": -1.175
   },
   "431100": {
-   "at": "2026-12-19T00:30:00Z",
-   "m": 4.798,
+   "at": "2026-12-19T09:15:00Z",
+   "m": 4.829,
    "state": "normal",
    "typical_high_m": 11.243,
    "typical_low_m": 0.0,
-   "vs_typical_high_m": -6.445
+   "vs_typical_high_m": -6.414
   },
   "44148": {
-   "at": "2026-12-19T00:30:00Z",
-   "m": 0.462,
+   "at": "2026-12-19T09:15:00Z",
+   "m": 0.416,
    "state": "unknown",
    "typical_high_m": null,
    "typical_low_m": null,
    "vs_typical_high_m": null
   },
   "46111": {
-   "at": "2026-12-18T16:00:00Z",
-   "m": 0.226,
+   "at": "2026-12-19T09:00:00Z",
+   "m": 0.287,
    "state": "normal",
    "typical_high_m": 1.0,
    "typical_low_m": 0.069,
-   "vs_typical_high_m": -0.774
+   "vs_typical_high_m": -0.713
   },
   "48110": {
-   "at": "2026-12-19T00:30:00Z",
-   "m": 0.669,
+   "at": "2026-12-19T09:15:00Z",
+   "m": 0.506,
    "state": "normal",
    "typical_high_m": 1.09,
    "typical_low_m": 0.135,
-   "vs_typical_high_m": -0.421
+   "vs_typical_high_m": -0.584
   },
   "48112": {
    "at": "2026-12-16T19:00:00Z",
@@ -62,92 +62,92 @@
    "vs_typical_high_m": null
   },
   "48113": {
-   "at": "2026-12-19T00:30:00Z",
-   "m": 2.027,
+   "at": "2026-12-19T09:15:00Z",
+   "m": 1.375,
    "state": "unknown",
    "typical_high_m": null,
    "typical_low_m": null,
    "vs_typical_high_m": null
   },
   "48121": {
-   "at": "2026-12-19T00:15:00Z",
-   "m": 0.537,
+   "at": "2026-12-19T09:15:00Z",
+   "m": 0.478,
    "state": "normal",
    "typical_high_m": 1.0,
    "typical_low_m": 0.01,
-   "vs_typical_high_m": -0.463
+   "vs_typical_high_m": -0.522
   },
   "48137": {
-   "at": "2026-12-19T00:30:00Z",
-   "m": 1.303,
+   "at": "2026-12-19T09:15:00Z",
+   "m": 1.206,
    "state": "above",
    "typical_high_m": 0.864,
    "typical_low_m": 0.236,
-   "vs_typical_high_m": 0.439
+   "vs_typical_high_m": 0.342
   },
   "48196": {
-   "at": "2026-12-19T00:30:00Z",
-   "m": 4.011,
+   "at": "2026-12-19T09:15:00Z",
+   "m": 4.035,
    "state": "unknown",
    "typical_high_m": null,
    "typical_low_m": null,
    "vs_typical_high_m": null
   },
   "49120": {
-   "at": "2026-12-18T16:00:00Z",
-   "m": 0.623,
+   "at": "2026-12-19T09:00:00Z",
+   "m": 0.701,
    "state": "normal",
    "typical_high_m": 1.5,
    "typical_low_m": 0.266,
-   "vs_typical_high_m": -0.877
+   "vs_typical_high_m": -0.799
   },
   "50141": {
-   "at": "2026-12-19T00:30:00Z",
-   "m": 0.584,
+   "at": "2026-12-19T09:15:00Z",
+   "m": 0.678,
    "state": "normal",
    "typical_high_m": 1.2,
    "typical_low_m": 0.131,
-   "vs_typical_high_m": -0.616
+   "vs_typical_high_m": -0.522
   },
   "53121": {
-   "at": "2026-12-19T00:15:00Z",
-   "m": 0.982,
-   "state": "normal",
+   "at": "2026-12-19T09:00:00Z",
+   "m": 1.128,
+   "state": "above",
    "typical_high_m": 1.113,
    "typical_low_m": 0.34,
-   "vs_typical_high_m": -0.131
+   "vs_typical_high_m": 0.015
   },
   "53125": {
-   "at": "2026-12-19T00:30:00Z",
-   "m": 0.858,
+   "at": "2026-12-19T09:15:00Z",
+   "m": 1.184,
    "state": "normal",
    "typical_high_m": 2.5,
    "typical_low_m": 0.473,
-   "vs_typical_high_m": -1.642
+   "vs_typical_high_m": -1.316
   },
   "53136": {
-   "at": "2026-12-19T00:30:00Z",
-   "m": 0.365,
+   "at": "2026-12-19T09:15:00Z",
+   "m": 0.386,
    "state": "normal",
    "typical_high_m": 0.5,
    "typical_low_m": 0.128,
-   "vs_typical_high_m": -0.135
+   "vs_typical_high_m": -0.114
   },
   "53151": {
-   "at": "2026-12-19T00:30:00Z",
-   "m": 15.544,
+   "at": "2026-12-19T09:15:00Z",
+   "m": 15.573,
    "state": "unknown",
    "typical_high_m": null,
    "typical_low_m": null,
    "vs_typical_high_m": null
   },
   "E83164": {
-   "at": "2026-12-19T00:30:00Z",
-   "m": -0.103,
+   "at": "2026-12-19T09:15:00Z",
+   "m": -0.116,
    "state": "below",
    "typical_high_m": 0.35,
    "typical_low_m": 0.01,
-   "vs_typical_high_m": -0.453
+   "vs_typical_high_m": -0.466
   }
  }
 }
