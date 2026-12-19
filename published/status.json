@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-19T07:03:50Z",
+ "generated": "2026-12-19T08:14:33Z",
  "datasets": [
   {
    "id": "lanes",
@@ -17,10 +17,10 @@
    "name": "Traffic orders and closures",
    "what": "Legal orders and closures on the lanes, from the Department for Transport's D-TRO service and councils' own notices",
    "schedule": "Every 6 hours",
-   "last_run": "2026-12-18T23:45:06Z",
+   "last_run": "2026-12-19T08:07:20Z",
    "result": "ok",
-   "last_ok": "2026-12-18T23:45:06Z",
-   "data_as_of": "2026-12-18"
+   "last_ok": "2026-12-19T08:07:20Z",
+   "data_as_of": "2026-12-19"
   },
   {
    "id": "council-closures",
@@ -143,7 +143,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 877,
+   "dtro_records": 875,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -162,7 +162,7 @@
    "kind": "council",
    "byways": 72,
    "unsurfaced_roads": 0,
-   "dtro_records": 852,
+   "dtro_records": 648,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -229,7 +229,7 @@
    "kind": "council",
    "byways": 17,
    "unsurfaced_roads": 0,
-   "dtro_records": 8320,
+   "dtro_records": 5855,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -253,7 +253,7 @@
    "kind": "council",
    "byways": 3,
    "unsurfaced_roads": 0,
-   "dtro_records": 208,
+   "dtro_records": 147,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -327,7 +327,7 @@
    "kind": "council",
    "byways": 17,
    "unsurfaced_roads": 0,
-   "dtro_records": 118,
+   "dtro_records": 71,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -360,7 +360,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 501,
+   "dtro_records": 394,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -398,7 +398,7 @@
    "kind": "council",
    "byways": 8,
    "unsurfaced_roads": 0,
-   "dtro_records": 229,
+   "dtro_records": 223,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -422,7 +422,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 1876,
+   "dtro_records": 1815,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -478,7 +478,7 @@
    "kind": "council",
    "byways": 61,
    "unsurfaced_roads": 0,
-   "dtro_records": 3202,
+   "dtro_records": 3014,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -525,7 +525,7 @@
    "kind": "council",
    "byways": 17,
    "unsurfaced_roads": 0,
-   "dtro_records": 249,
+   "dtro_records": 205,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -549,7 +549,7 @@
    "kind": "council",
    "byways": 385,
    "unsurfaced_roads": 0,
-   "dtro_records": 4114,
+   "dtro_records": 3505,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -590,7 +590,7 @@
    "kind": "council",
    "byways": 31,
    "unsurfaced_roads": 0,
-   "dtro_records": 174,
+   "dtro_records": 175,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -623,7 +623,7 @@
    "kind": "council",
    "byways": 28,
    "unsurfaced_roads": 0,
-   "dtro_records": 2948,
+   "dtro_records": 2912,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -691,7 +691,7 @@
    "kind": "council",
    "byways": 727,
    "unsurfaced_roads": 0,
-   "dtro_records": 3859,
+   "dtro_records": 3043,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -728,7 +728,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 24,
+   "dtro_records": 23,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -747,7 +747,7 @@
    "kind": "council",
    "byways": 15,
    "unsurfaced_roads": 0,
-   "dtro_records": 1776,
+   "dtro_records": 1242,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -881,7 +881,7 @@
    "kind": "council",
    "byways": 12,
    "unsurfaced_roads": 0,
-   "dtro_records": 1767,
+   "dtro_records": 1750,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -960,7 +960,7 @@
    "kind": "council",
    "byways": 59,
    "unsurfaced_roads": 0,
-   "dtro_records": 2282,
+   "dtro_records": 2185,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1001,7 +1001,7 @@
    "kind": "council",
    "byways": 26,
    "unsurfaced_roads": 101,
-   "dtro_records": 1273,
+   "dtro_records": 980,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1033,7 +1033,7 @@
    "kind": "council",
    "byways": 189,
    "unsurfaced_roads": 0,
-   "dtro_records": 3273,
+   "dtro_records": 3207,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1066,7 +1066,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 2,
+   "dtro_records": 1,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1085,7 +1085,7 @@
    "kind": "council",
    "byways": 289,
    "unsurfaced_roads": 0,
-   "dtro_records": 9070,
+   "dtro_records": 8195,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1243,7 +1243,7 @@
    "kind": "council",
    "byways": 612,
    "unsurfaced_roads": 0,
-   "dtro_records": 3925,
+   "dtro_records": 2666,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1350,7 +1350,7 @@
    "kind": "council",
    "byways": 209,
    "unsurfaced_roads": 0,
-   "dtro_records": 3258,
+   "dtro_records": 2300,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1402,7 +1402,7 @@
    "kind": "council",
    "byways": 8,
    "unsurfaced_roads": 0,
-   "dtro_records": 258,
+   "dtro_records": 259,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1426,7 +1426,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 174,
+   "dtro_records": 106,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1508,7 +1508,7 @@
    "kind": "council",
    "byways": 230,
    "unsurfaced_roads": 0,
-   "dtro_records": 6828,
+   "dtro_records": 5317,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1551,7 +1551,7 @@
    "kind": "council",
    "byways": 89,
    "unsurfaced_roads": 0,
-   "dtro_records": 957,
+   "dtro_records": 909,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1579,7 +1579,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 357,
+   "dtro_records": 354,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1625,7 +1625,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 189,
+   "dtro_records": 122,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1644,7 +1644,7 @@
    "kind": "council",
    "byways": 46,
    "unsurfaced_roads": 0,
-   "dtro_records": 1263,
+   "dtro_records": 959,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1677,7 +1677,7 @@
    "kind": "council",
    "byways": 14,
    "unsurfaced_roads": 0,
-   "dtro_records": 1744,
+   "dtro_records": 1287,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1724,7 +1724,7 @@
    "kind": "council",
    "byways": 169,
    "unsurfaced_roads": 0,
-   "dtro_records": 3351,
+   "dtro_records": 2623,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1767,7 +1767,7 @@
    "kind": "council",
    "byways": 55,
    "unsurfaced_roads": 370,
-   "dtro_records": 8923,
+   "dtro_records": 8731,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1812,7 +1812,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 344,
+   "dtro_records": 271,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1831,7 +1831,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 1431,
+   "dtro_records": 1421,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1895,7 +1895,7 @@
    "kind": "council",
    "byways": 4,
    "unsurfaced_roads": 0,
-   "dtro_records": 1443,
+   "dtro_records": 1013,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1964,7 +1964,7 @@
    "kind": "council",
    "byways": 75,
    "unsurfaced_roads": 545,
-   "dtro_records": 4025,
+   "dtro_records": 3090,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2009,7 +2009,7 @@
    "kind": "council",
    "byways": 7,
    "unsurfaced_roads": 0,
-   "dtro_records": 661,
+   "dtro_records": 619,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2033,7 +2033,7 @@
    "kind": "council",
    "byways": 64,
    "unsurfaced_roads": 0,
-   "dtro_records": 517,
+   "dtro_records": 388,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2115,7 +2115,7 @@
    "kind": "council",
    "byways": 62,
    "unsurfaced_roads": 633,
-   "dtro_records": 4997,
+   "dtro_records": 3523,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2152,7 +2152,7 @@
    "kind": "council",
    "byways": 431,
    "unsurfaced_roads": 75,
-   "dtro_records": 1330,
+   "dtro_records": 1297,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2227,7 +2227,7 @@
    "kind": "council",
    "byways": 137,
    "unsurfaced_roads": 0,
-   "dtro_records": 4075,
+   "dtro_records": 3517,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2452,7 +2452,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 315,
+   "dtro_records": 314,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2471,7 +2471,7 @@
    "kind": "council",
    "byways": 2,
    "unsurfaced_roads": 0,
-   "dtro_records": 851,
+   "dtro_records": 819,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2533,7 +2533,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 266,
+   "dtro_records": 203,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2552,7 +2552,7 @@
    "kind": "council",
    "byways": 10,
    "unsurfaced_roads": 0,
-   "dtro_records": 914,
+   "dtro_records": 702,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2576,7 +2576,7 @@
    "kind": "council",
    "byways": 24,
    "unsurfaced_roads": 0,
-   "dtro_records": 1216,
+   "dtro_records": 1213,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2637,7 +2637,7 @@
    "kind": "council",
    "byways": 1,
    "unsurfaced_roads": 0,
-   "dtro_records": 320,
+   "dtro_records": 319,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2661,7 +2661,7 @@
    "kind": "council",
    "byways": 16,
    "unsurfaced_roads": 0,
-   "dtro_records": 4217,
+   "dtro_records": 3243,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2707,7 +2707,7 @@
    "kind": "council",
    "byways": 1,
    "unsurfaced_roads": 0,
-   "dtro_records": 236,
+   "dtro_records": 160,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2763,7 +2763,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 117,
+   "dtro_records": 94,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2823,7 +2823,7 @@
    "kind": "council",
    "byways": 69,
    "unsurfaced_roads": 0,
-   "dtro_records": 3885,
+   "dtro_records": 3183,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2847,7 +2847,7 @@
    "kind": "council",
    "byways": 12,
    "unsurfaced_roads": 0,
-   "dtro_records": 87,
+   "dtro_records": 71,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2875,7 +2875,7 @@
    "kind": "council",
    "byways": 3,
    "unsurfaced_roads": 0,
-   "dtro_records": 303,
+   "dtro_records": 216,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2912,7 +2912,7 @@
    "kind": "council",
    "byways": 327,
    "unsurfaced_roads": 0,
-   "dtro_records": 6694,
+   "dtro_records": 4740,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2949,7 +2949,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 918,
+   "dtro_records": 901,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2968,7 +2968,7 @@
    "kind": "council",
    "byways": 137,
    "unsurfaced_roads": 41,
-   "dtro_records": 1690,
+   "dtro_records": 1295,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -3030,7 +3030,7 @@
    "kind": "council",
    "byways": 7,
    "unsurfaced_roads": 0,
-   "dtro_records": 217,
+   "dtro_records": 171,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -3067,7 +3067,7 @@
    "kind": "council",
    "byways": 8,
    "unsurfaced_roads": 0,
-   "dtro_records": 419,
+   "dtro_records": 308,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -3095,7 +3095,7 @@
    "kind": "council",
    "byways": 1,
    "unsurfaced_roads": 0,
-   "dtro_records": 403,
+   "dtro_records": 386,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -3132,7 +3132,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 96,
+   "dtro_records": 65,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -3164,7 +3164,7 @@
    "kind": "council",
    "byways": 3,
    "unsurfaced_roads": 0,
-   "dtro_records": 760,
+   "dtro_records": 632,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -3188,7 +3188,7 @@
    "kind": "council",
    "byways": 12,
    "unsurfaced_roads": 0,
-   "dtro_records": 354,
+   "dtro_records": 251,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -3257,7 +3257,7 @@
    "kind": "council",
    "byways": 20,
    "unsurfaced_roads": 0,
-   "dtro_records": 4560,
+   "dtro_records": 4419,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -3281,7 +3281,7 @@
    "kind": "council",
    "byways": 484,
    "unsurfaced_roads": 0,
-   "dtro_records": 946,
+   "dtro_records": 627,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -3313,7 +3313,7 @@
    "kind": "council",
    "byways": 60,
    "unsurfaced_roads": 0,
-   "dtro_records": 1221,
+   "dtro_records": 914,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -3345,7 +3345,7 @@
    "kind": "council",
    "byways": 46,
    "unsurfaced_roads": 0,
-   "dtro_records": 1988,
+   "dtro_records": 1612,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -3382,7 +3382,7 @@
    "kind": "council",
    "byways": 94,
    "unsurfaced_roads": 0,
-   "dtro_records": 2181,
+   "dtro_records": 1557,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -3424,7 +3424,7 @@
    "kind": "council",
    "byways": 602,
    "unsurfaced_roads": 0,
-   "dtro_records": 3466,
+   "dtro_records": 2964,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -3457,7 +3457,7 @@
    "kind": "council",
    "byways": 36,
    "unsurfaced_roads": 0,
-   "dtro_records": 395,
+   "dtro_records": 328,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -3481,7 +3481,7 @@
    "kind": "council",
    "byways": 11,
    "unsurfaced_roads": 0,
-   "dtro_records": 381,
+   "dtro_records": 281,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -3527,7 +3527,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 791,
+   "dtro_records": 783,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -3546,7 +3546,7 @@
    "kind": "council",
    "byways": 24,
    "unsurfaced_roads": 0,
-   "dtro_records": 3277,
+   "dtro_records": 2640,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -3570,7 +3570,7 @@
    "kind": "council",
    "byways": 0,
    "unsurfaced_roads": 0,
-   "dtro_records": 543,
+   "dtro_records": 452,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
