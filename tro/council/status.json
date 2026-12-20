@@ -46,8 +46,6 @@
  },
  "hertfordshire-ptros": {
   "authority": "Hertfordshire",
-  "error": "robots.txt on gis.hertfordshire.gov.uk disallows https://gis.hertfordshire.gov.uk/webmaps/rest/services/public/row/MapServer/3/query?where=VALCHAR%3D%27BOAT%27&outFields=PATHNAME%2CPARISH%2CPATHNUMB%2CUNITID%2CPTROTYPE%2CPTROYEAR%2CPTROURL%2COBJECTID&f=json&returnGeometry=true&outSR=27700&resultOffs",
-  "failing_since": "2026-12-20",
   "items": 26,
   "last_ok": "2026-12-20",
   "name": "Hertfordshire County Council - rights of way layer (permanent traffic regulation orders)",
@@ -84,8 +82,6 @@
  },
  "somerset-closures": {
   "authority": "Somerset",
-  "error": "HTTP 503 for https://www.somerset.gov.uk/wp-json/wp/v2/row_closures?per_page=100&page=1: b'<!DOCTYPE html>\\n<html>\\n<head>\\n\\t<meta charset=\"UTF-8\">\\n\\t<title>Your access to this site has been limited by the site owner</title>\\n\\t<style>\\n\\t\\thtml {\\n\\t\\t\\tfont-family: \"Helvetica Neue\", Helvetica, A",
-  "failing_since": "2026-12-20",
   "items": 0,
   "last_ok": "2026-12-20",
   "name": "Somerset Council - rights of way closures and traffic orders",
