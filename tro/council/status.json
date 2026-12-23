@@ -82,6 +82,8 @@
  },
  "somerset-closures": {
   "authority": "Somerset",
+  "error": "HTTP 503 for https://www.somerset.gov.uk/wp-json/wp/v2/row_closures?per_page=100&page=1: b'<!DOCTYPE html>\\n<html>\\n<head>\\n\\t<meta charset=\"UTF-8\">\\n\\t<title>Your access to this site has been limited by the site owner</title>\\n\\t<style>\\n\\t\\thtml {\\n\\t\\t\\tfont-family: \"Helvetica Neue\", Helvetica, A",
+  "failing_since": "2026-12-23",
   "items": 0,
   "last_ok": "2026-12-23",
   "name": "Somerset Council - rights of way closures and traffic orders",
@@ -103,7 +105,7 @@
   "items": 3,
   "last_ok": "2026-12-23",
   "name": "Suffolk County Council - live temporary PROW closures",
-  "records": 91,
+  "records": 90,
   "review": 0,
   "unmatched": 0
  },
