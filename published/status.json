@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-24T07:57:47Z",
+ "generated": "2026-12-24T09:03:20Z",
  "datasets": [
   {
    "id": "lanes",
@@ -17,9 +17,9 @@
    "name": "Traffic orders and closures",
    "what": "Legal orders and closures on the lanes, from the Department for Transport's D-TRO service and councils' own notices",
    "schedule": "Every 6 hours",
-   "last_run": "2026-12-24T00:30:07Z",
+   "last_run": "2026-12-24T08:59:32Z",
    "result": "ok",
-   "last_ok": "2026-12-24T00:30:07Z",
+   "last_ok": "2026-12-24T08:59:32Z",
    "data_as_of": "2026-12-24"
   },
   {
@@ -549,7 +549,7 @@
    "kind": "council",
    "byways": 385,
    "unsurfaced_roads": 0,
-   "dtro_records": 1957,
+   "dtro_records": 1958,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -1091,7 +1091,7 @@
    "kind": "council",
    "byways": 289,
    "unsurfaced_roads": 0,
-   "dtro_records": 6877,
+   "dtro_records": 6879,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2233,7 +2233,7 @@
    "kind": "council",
    "byways": 137,
    "unsurfaced_roads": 0,
-   "dtro_records": 2033,
+   "dtro_records": 2036,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
@@ -2276,7 +2276,7 @@
    "kind": "council",
    "byways": 218,
    "unsurfaced_roads": 41,
-   "dtro_records": 801,
+   "dtro_records": 805,
    "dtro": "Publishes to D-TRO",
    "sources": [
     {
