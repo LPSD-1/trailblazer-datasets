@@ -3,7 +3,7 @@
   "changed": false,
   "council": "Bracknell Forest Council",
   "failing_since": null,
-  "last_ok": "2026-12-24",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [],
    "dropped": [],
@@ -21,7 +21,7 @@
   "changed": false,
   "council": "Central Bedfordshire Council",
   "failing_since": null,
-  "last_ok": "2026-12-24",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [],
    "dropped": [],
@@ -53,7 +53,7 @@
   "changed": false,
   "council": "Cambridgeshire County Council",
   "failing_since": null,
-  "last_ok": "2026-12-24",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [],
    "dropped": [],
@@ -71,7 +71,7 @@
   "changed": false,
   "council": "Cheshire West and Chester Council",
   "failing_since": null,
-  "last_ok": "2026-12-24",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [],
    "dropped": [],
@@ -89,7 +89,7 @@
   "changed": false,
   "council": "Cheshire East Council",
   "failing_since": null,
-  "last_ok": "2026-12-24",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [],
    "dropped": [],
@@ -107,7 +107,7 @@
   "changed": false,
   "council": "Devon County Council",
   "failing_since": null,
-  "last_ok": "2026-12-24",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [],
    "dropped": [],
@@ -125,7 +125,7 @@
   "changed": false,
   "council": "Durham County Council",
   "failing_since": null,
-  "last_ok": "2026-12-18",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [],
    "dropped": [],
@@ -143,7 +143,7 @@
   "changed": true,
   "council": "Derbyshire County Council",
   "failing_since": null,
-  "last_ok": "2026-12-24",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [],
    "dropped": [],
@@ -161,7 +161,7 @@
   "changed": false,
   "council": "Dudley Metropolitan Borough Council",
   "failing_since": null,
-  "last_ok": "2026-12-18",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [],
    "dropped": [],
@@ -179,7 +179,7 @@
   "changed": false,
   "council": "East Sussex County Council",
   "failing_since": null,
-  "last_ok": "2026-12-24",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [],
    "dropped": [],
@@ -197,7 +197,7 @@
   "changed": false,
   "council": "Essex County Council",
   "failing_since": null,
-  "last_ok": "2026-12-24",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [],
    "dropped": [],
@@ -212,28 +212,17 @@
   "ways": 297
  },
  "HD": {
-  "changed": false,
   "council": "Hertfordshire County Council",
-  "failing_since": null,
+  "error": "robots.txt on gis.hertfordshire.gov.uk disallows https://gis.hertfordshire.gov.uk/webmaps/rest/services/public/row/MapServer/3/query?where=VALCHAR%3D%27BOAT%27&outFields=%2A&f=json&returnGeometry=true&outSR=27700&resultOffset=0&resultRecordCount=1000",
+  "failing_since": "2026-12-25",
   "last_ok": "2026-12-24",
-  "merge": {
-   "added": [],
-   "dropped": [],
-   "kept": 225,
-   "new_share": 0.0,
-   "rowmaps": 225,
-   "used": true,
-   "why_not": null
-  },
-  "ok": true,
-  "records": 217,
-  "ways": 217
+  "ok": false
  },
  "HP": {
   "changed": false,
   "council": "Hampshire County Council",
   "failing_since": null,
-  "last_ok": "2026-12-24",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [
     "HP|Abbotts Ann|001/KS101-HST01/1"
@@ -253,7 +242,7 @@
   "changed": false,
   "council": "Isle of Wight Council",
   "failing_since": null,
-  "last_ok": "2026-12-24",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [],
    "dropped": [
@@ -293,7 +282,7 @@
   "changed": false,
   "council": "Kirklees Council",
   "failing_since": null,
-  "last_ok": "2026-12-18",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [],
    "dropped": [],
@@ -311,7 +300,7 @@
   "changed": false,
   "council": "Lake District National Park Authority",
   "failing_since": null,
-  "last_ok": "2026-12-18",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [],
    "dropped": [],
@@ -329,7 +318,7 @@
   "changed": true,
   "council": "Lancashire County Council",
   "failing_since": null,
-  "last_ok": "2026-12-24",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [
     "LA|0106|026",
@@ -350,7 +339,7 @@
   "changed": false,
   "council": "Leeds City Council",
   "failing_since": null,
-  "last_ok": "2026-12-18",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [],
    "dropped": [],
@@ -368,7 +357,7 @@
   "changed": false,
   "council": "Northumberland County Council",
   "failing_since": null,
-  "last_ok": "2026-12-24",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [
     "ND|502|155",
@@ -396,7 +385,7 @@
   "changed": true,
   "council": "Oxfordshire County Council",
   "failing_since": null,
-  "last_ok": "2026-12-24",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [],
    "dropped": [],
@@ -414,7 +403,7 @@
   "changed": false,
   "council": "St Helens Council",
   "failing_since": null,
-  "last_ok": "2026-12-18",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [],
    "dropped": [],
@@ -432,7 +421,7 @@
   "changed": false,
   "council": "Surrey County Council",
   "failing_since": null,
-  "last_ok": "2026-12-18",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [],
    "dropped": [],
@@ -450,7 +439,7 @@
   "changed": true,
   "council": "West Berkshire Council",
   "failing_since": null,
-  "last_ok": "2026-12-24",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [],
    "dropped": [],
@@ -468,7 +457,7 @@
   "changed": false,
   "council": "Wokingham Borough Council",
   "failing_since": null,
-  "last_ok": "2026-12-24",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [],
    "dropped": [],
@@ -486,7 +475,7 @@
   "changed": false,
   "council": "Telford & Wrekin Council",
   "failing_since": null,
-  "last_ok": "2026-12-18",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [],
    "dropped": [],
@@ -504,7 +493,7 @@
   "changed": false,
   "council": "Wiltshire Council",
   "failing_since": null,
-  "last_ok": "2026-12-24",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [],
    "dropped": [],
@@ -522,7 +511,7 @@
   "changed": false,
   "council": "Stockport Metropolitan Borough Council",
   "failing_since": null,
-  "last_ok": "2026-12-18",
+  "last_ok": "2026-12-25",
   "merge": {
    "added": [
     "YY|M|28"
