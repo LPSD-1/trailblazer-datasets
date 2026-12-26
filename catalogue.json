@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-26T18:57:51Z",
+ "generated": "2026-12-26T19:45:26Z",
  "attribution": "Map and routing data \u00a9 OpenStreetMap contributors, ODbL. Byways for Bracknell Forest Council, Central Bedfordshire Council, Buckinghamshire Council, Cambridgeshire County Council, Cheshire West and Chester Council, Durham County Council, Derbyshire County Council, Dudley Metropolitan Borough Council, East Sussex County Council, Hertfordshire County Council, Kirklees Council, Lake District National Park Authority, Lancashire County Council, Leeds City Council, Northumberland County Council, Oxfordshire County Council, St Helens Council, Surrey County Council, Wokingham Borough Council, Telford & Wrekin Council, Wiltshire Council and Stockport Metropolitan Borough Council, from the councils' own layers, contain public sector information licensed under the Open Government Licence v3.0. Byways for Cheshire East Council, Devon County Council, Essex County Council and West Berkshire Council come from the councils' own layers, published without a stated licence. Other rights of way in England and Wales contain public sector information licensed under the Open Government Licence v3.0, via rowmaps.com. Contains OS data \u00a9 Crown copyright and database right 2026. Unsurfaced unclassified roads from the highway records of Devon County Council, North Yorkshire Council, Norfolk County Council, Lincolnshire County Council, Northumberland County Council, East Riding of Yorkshire Council, Oxfordshire County Council and Surrey County Council.",
  "baseUrl": "https://lpsd-1.github.io/trailblazer-datasets/",
  "overviews": [
@@ -81,108 +81,108 @@
     "kind": "wet",
     "region": "east-anglia",
     "file": "https://lpsd-1.github.io/trailblazer-datasets/published/wet/east-anglia.json",
-    "sha256": "f9d009ef430a2959b863acbb616a4f893a737af3e291c523d6a710ab75c27799",
-    "bytes": 25072,
-    "asOf": "2026-12-26T10:25:21Z"
+    "sha256": "a6fe180ca10d04850c52b6bb8097d9043c0481085001b627eefd3d96fbbe2764",
+    "bytes": 27703,
+    "asOf": "2026-12-26T19:31:30Z"
    },
    {
     "id": "gb-midlands-wet",
     "kind": "wet",
     "region": "midlands",
     "file": "https://lpsd-1.github.io/trailblazer-datasets/published/wet/midlands.json",
-    "sha256": "78f0f61522d99b531e3f82c203fe36695c8198c8f8d1968546e8414e84bfe534",
-    "bytes": 39982,
-    "asOf": "2026-12-26T10:25:21Z"
+    "sha256": "552c3b06101568f3afdb2532f8b99506ef0343773a3b00b0891be72dc838ac0b",
+    "bytes": 45921,
+    "asOf": "2026-12-26T19:31:30Z"
    },
    {
     "id": "gb-north-wet",
     "kind": "wet",
     "region": "north",
     "file": "https://lpsd-1.github.io/trailblazer-datasets/published/wet/north.json",
-    "sha256": "0ff458145153465bd24b00cf361c48aaa1b147012c439347cd82a7e6fab7c61c",
-    "bytes": 37983,
-    "asOf": "2026-12-26T10:25:21Z"
+    "sha256": "79d15e364cfd1706314296556dce59914c15d1e7da7f542f0562e0268a501396",
+    "bytes": 42197,
+    "asOf": "2026-12-26T19:31:30Z"
    },
    {
     "id": "gb-south-east-wet",
     "kind": "wet",
     "region": "south-east",
     "file": "https://lpsd-1.github.io/trailblazer-datasets/published/wet/south-east.json",
-    "sha256": "0172ee667fa3465918a83ab30f61880265398f1bba2283bb666fb84268a48a79",
-    "bytes": 36658,
-    "asOf": "2026-12-26T10:25:21Z"
+    "sha256": "cce5eca11280dc46c865c6ae164c8888e95461a12e1d82d9c9b8ceb58144f3a5",
+    "bytes": 38097,
+    "asOf": "2026-12-26T19:31:30Z"
    },
    {
     "id": "gb-south-west-wet",
     "kind": "wet",
     "region": "south-west",
     "file": "https://lpsd-1.github.io/trailblazer-datasets/published/wet/south-west.json",
-    "sha256": "0040c17667e109ae6ddceabfa329bdcbe109f163b9864cbdad1a88d5c1092b22",
-    "bytes": 26386,
-    "asOf": "2026-12-26T10:25:21Z"
+    "sha256": "4e32247456a76b4280b7d775533eba000a5afc800e44253580250a00daaaf172",
+    "bytes": 26250,
+    "asOf": "2026-12-26T19:31:30Z"
    },
    {
     "id": "gb-wales-wet",
     "kind": "wet",
     "region": "wales",
     "file": "https://lpsd-1.github.io/trailblazer-datasets/published/wet/wales.json",
-    "sha256": "3d0b58fdf55786b882f0139bf19b9ffbd9abdca72f9214d1d05d0b1c92fa5db9",
-    "bytes": 13663,
-    "asOf": "2026-12-26T10:25:21Z"
+    "sha256": "343a86b1930b330384d9370525fbb5db61149f118190d60934bbe93231bdb6ab",
+    "bytes": 14612,
+    "asOf": "2026-12-26T19:31:30Z"
    },
    {
     "id": "gb-east-anglia-rivers",
     "kind": "rivers",
     "region": "east-anglia",
     "file": "https://lpsd-1.github.io/trailblazer-datasets/published/rivers/east-anglia.json",
-    "sha256": "689a579926227c25feec798cb853331054e09cf51025b0f8e3b067904063c7c9",
-    "bytes": 3650,
-    "asOf": "2026-12-26T10:30:39Z"
+    "sha256": "f3e55f54e7bf3d3c5092b9ddf20ccccf23adeb306656058c1a58b1e20ae2914c",
+    "bytes": 3648,
+    "asOf": "2026-12-26T19:41:32Z"
    },
    {
     "id": "gb-midlands-rivers",
     "kind": "rivers",
     "region": "midlands",
     "file": "https://lpsd-1.github.io/trailblazer-datasets/published/rivers/midlands.json",
-    "sha256": "09e6af43122950193c69f2c49298d84f6dfb961741cfec13fcc7a0f68c7635f8",
-    "bytes": 5680,
-    "asOf": "2026-12-26T10:30:39Z"
+    "sha256": "dbfe778a68223b2f7dbea4f6872b7f96568e1d4d3c15338a1954c570a1ada435",
+    "bytes": 5683,
+    "asOf": "2026-12-26T19:41:32Z"
    },
    {
     "id": "gb-north-rivers",
     "kind": "rivers",
     "region": "north",
     "file": "https://lpsd-1.github.io/trailblazer-datasets/published/rivers/north.json",
-    "sha256": "970928e6b164c200d052cb0a6a7ddd31e42be7eb81765f75f1579620ba831445",
+    "sha256": "2f45617b52bc1f7a1c09beadba76d17a64674901eb8a0b7b3d2f22fa6b659368",
     "bytes": 9138,
-    "asOf": "2026-12-26T10:30:39Z"
+    "asOf": "2026-12-26T19:41:32Z"
    },
    {
     "id": "gb-south-east-rivers",
     "kind": "rivers",
     "region": "south-east",
     "file": "https://lpsd-1.github.io/trailblazer-datasets/published/rivers/south-east.json",
-    "sha256": "0fe4dd563c44ccf47e90d01c5e8ead6fe2df32aab1780e965ebc38ce6a5d85a7",
-    "bytes": 5364,
-    "asOf": "2026-12-26T10:30:39Z"
+    "sha256": "6803c0edc03a7914dbab1c43f3752c72cc91f65c8079c740fbc9f264b610ca6d",
+    "bytes": 5363,
+    "asOf": "2026-12-26T19:41:32Z"
    },
    {
     "id": "gb-south-west-rivers",
     "kind": "rivers",
     "region": "south-west",
     "file": "https://lpsd-1.github.io/trailblazer-datasets/published/rivers/south-west.json",
-    "sha256": "bc838c576fa88b444aeb4d67807ea529c8386c3a67faa87672d3d352ef93002e",
-    "bytes": 3274,
-    "asOf": "2026-12-26T10:30:39Z"
+    "sha256": "4c5006aaa3c4884daf98de3ba9d7a08f8cef38a33022fe6984108d4408dab247",
+    "bytes": 3276,
+    "asOf": "2026-12-26T19:41:32Z"
    },
    {
     "id": "gb-wales-rivers",
     "kind": "rivers",
     "region": "wales",
     "file": "https://lpsd-1.github.io/trailblazer-datasets/published/rivers/wales.json",
-    "sha256": "2a6039ebf166d994d217135831e51753cf99d3ec1d43f01f4c85e9efe00314ae",
-    "bytes": 2404,
-    "asOf": "2026-12-26T10:30:39Z"
+    "sha256": "27bf878c05a45a8b877a0b26f2668159fb610eb11ff7fa13f20c45e9f0c2c7bd",
+    "bytes": 2403,
+    "asOf": "2026-12-26T19:41:32Z"
    }
   ]
  },
@@ -295,7 +295,7 @@
           "east": 5,
           "north": 50
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/E0_N45.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/E0_N45.rd5",
          "sha256": "d56bd50e79a131b6002b22bed79ef09fb1b00cb8d51e2f134cd8add716901cc4",
          "bytes": 127261650
         },
@@ -323,7 +323,7 @@
           "east": 5,
           "north": 55
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/E0_N50.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/E0_N50.rd5",
          "sha256": "ddd487f3e599d3d9fbd9cde39e9dde212abd82caf6295dc83df94335dfae1558",
          "bytes": 79485035
         },
@@ -783,7 +783,7 @@
           "east": -5,
           "north": 50
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/W10_N45.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/W10_N45.rd5",
          "sha256": "bbadae4466ab6d68dffe1032feb4176a009d3a5db378727e818faff590ea347b",
          "bytes": 144971
         },
@@ -797,7 +797,7 @@
           "east": 0,
           "north": 50
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/W5_N45.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/W5_N45.rd5",
          "sha256": "2797283e62629fd67a87dca442335b4e8885e24a6c54fce3ae509a4cd33921c1",
          "bytes": 64221161
         },
@@ -811,7 +811,7 @@
           "east": 5,
           "north": 50
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/E0_N45.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/E0_N45.rd5",
          "sha256": "d56bd50e79a131b6002b22bed79ef09fb1b00cb8d51e2f134cd8add716901cc4",
          "bytes": 127261650
         },
@@ -839,7 +839,7 @@
           "east": -5,
           "north": 55
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/W10_N50.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/W10_N50.rd5",
          "sha256": "96a023f81edd98c3bee3e4bfe4f365031010a7e66d03f7bfc926feab2f0ee25e",
          "bytes": 43564346
         },
@@ -853,7 +853,7 @@
           "east": 0,
           "north": 55
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/W5_N50.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/W5_N50.rd5",
          "sha256": "5bd6cc00f49e30d721f9132eef3eaafe84d7aa3324a57e6b8119465193f59bf1",
          "bytes": 140056171
         },
@@ -867,7 +867,7 @@
           "east": 5,
           "north": 55
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/E0_N50.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/E0_N50.rd5",
          "sha256": "ddd487f3e599d3d9fbd9cde39e9dde212abd82caf6295dc83df94335dfae1558",
          "bytes": 79485035
         },
@@ -1341,7 +1341,7 @@
           "east": -5,
           "north": 55
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/W10_N50.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/W10_N50.rd5",
          "sha256": "96a023f81edd98c3bee3e4bfe4f365031010a7e66d03f7bfc926feab2f0ee25e",
          "bytes": 43564346
         },
@@ -1355,7 +1355,7 @@
           "east": -5,
           "north": 60
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/W10_N55.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/W10_N55.rd5",
          "sha256": "d681f1ec2cb7f6402393a807c6906837e09c623c1b311ec3a8cd8a892132493c",
          "bytes": 5538324
         }
@@ -1543,7 +1543,7 @@
           "east": 5,
           "north": 55
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/E0_N50.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/E0_N50.rd5",
          "sha256": "ddd487f3e599d3d9fbd9cde39e9dde212abd82caf6295dc83df94335dfae1558",
          "bytes": 79485035
         },
@@ -1595,7 +1595,7 @@
           "east": 5,
           "north": 60
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/E0_N55.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/E0_N55.rd5",
          "sha256": "bd7c93caa70bc32ded063c78befc3a879e8f506ef46a35cbbdbbde5667502475",
          "bytes": 40463
         },
@@ -3567,7 +3567,7 @@
           "east": -5,
           "north": 55
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/W10_N50.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/W10_N50.rd5",
          "sha256": "96a023f81edd98c3bee3e4bfe4f365031010a7e66d03f7bfc926feab2f0ee25e",
          "bytes": 43564346
         },
@@ -3581,7 +3581,7 @@
           "east": 0,
           "north": 55
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/W5_N50.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/W5_N50.rd5",
          "sha256": "5bd6cc00f49e30d721f9132eef3eaafe84d7aa3324a57e6b8119465193f59bf1",
          "bytes": 140056171
         },
@@ -3595,7 +3595,7 @@
           "east": 5,
           "north": 55
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/E0_N50.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/E0_N50.rd5",
          "sha256": "ddd487f3e599d3d9fbd9cde39e9dde212abd82caf6295dc83df94335dfae1558",
          "bytes": 79485035
         },
@@ -3609,7 +3609,7 @@
           "east": -5,
           "north": 60
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/W10_N55.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/W10_N55.rd5",
          "sha256": "d681f1ec2cb7f6402393a807c6906837e09c623c1b311ec3a8cd8a892132493c",
          "bytes": 5538324
         },
@@ -3623,7 +3623,7 @@
           "east": 0,
           "north": 60
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/W5_N55.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/W5_N55.rd5",
          "sha256": "1bcdc87aea6f5e993bd24b3a0c3425f4abe396d3962fb31943e6a15c281d0925",
          "bytes": 26529279
         },
@@ -3637,7 +3637,7 @@
           "east": 5,
           "north": 60
          },
-         "file": "https://github.com/lpsd-1/trailblazer-datasets/releases/download/routing/E0_N55.rd5",
+         "file": "https://github.com/LPSD-1/trailblazer-datasets/releases/download/routing/E0_N55.rd5",
          "sha256": "bd7c93caa70bc32ded063c78befc3a879e8f506ef46a35cbbdbbde5667502475",
          "bytes": 40463
         },
