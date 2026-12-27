@@ -679,6 +679,8 @@
   "collected": "2026-12-27",
   "council": "Dorset Council",
   "digest": "5a2fc574364b84f099e413443657ac563208d711a5f8e9e4ad2bff6760320511",
+  "error": "HTTP 522 for https://gi.dorsetcouncil.gov.uk/geoserver/countryside/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=countryside:route_closed&outputFormat=application/json: b'<!DOCTYPE html>\\",
+  "failing_since": "2026-12-27",
   "file": "dorset-closures-7240aa9028.json",
   "id": "dorset-closures",
   "kind": "json"
@@ -688,6 +690,8 @@
   "collected": "2026-12-27",
   "council": "Dorset Council",
   "digest": "163ebebc8d7c0b03d76beb0d363559f7606bf4a1f93b299af6cec70d8589b4f1",
+  "error": "HTTP 522 for https://gi.dorsetcouncil.gov.uk/geoserver/countryside/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=countryside:v_dmmo_public&outputFormat=application/json&propertyName=dmmo_",
+  "failing_since": "2026-12-27",
   "file": "dorset-dmmo-6d5361e705.json",
   "id": "dorset-dmmo",
   "kind": "json"
