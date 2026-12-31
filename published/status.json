@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-31T11:29:58Z",
+ "generated": "2026-12-31T20:44:34Z",
  "datasets": [
   {
    "id": "lanes",
@@ -27,9 +27,9 @@
    "name": "Council closures",
    "what": "Closures and orders read from councils' own websites and maps",
    "schedule": "Every 6 hours",
-   "last_run": "2026-12-31T08:39:31Z",
+   "last_run": "2026-12-31T20:42:37Z",
    "result": "ok",
-   "last_ok": "2026-12-31T08:39:31Z",
+   "last_ok": "2026-12-31T20:42:37Z",
    "data_as_of": "2026-12-31"
   },
   {
@@ -2678,7 +2678,7 @@
     {
      "what": "Closures",
      "from": "Somerset Council - rights of way closures and traffic orders",
-     "as_of": "2026-12-30"
+     "as_of": "2026-12-31"
     },
     {
      "what": "Traffic orders",
