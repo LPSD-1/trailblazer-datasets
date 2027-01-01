@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2027-01-01T08:58:07Z",
+ "generated": "2027-01-01T09:58:54Z",
  "datasets": [
   {
    "id": "lanes",
@@ -17,10 +17,10 @@
    "name": "Traffic orders and closures",
    "what": "Legal orders and closures on the lanes, from the Department for Transport's D-TRO service and councils' own notices",
    "schedule": "Every 6 hours",
-   "last_run": "2026-12-31T20:57:23Z",
+   "last_run": "2027-01-01T09:55:31Z",
    "result": "ok",
-   "last_ok": "2026-12-31T20:57:23Z",
-   "data_as_of": "2026-12-31"
+   "last_ok": "2027-01-01T09:55:31Z",
+   "data_as_of": "2027-01-01"
   },
   {
    "id": "council-closures",
