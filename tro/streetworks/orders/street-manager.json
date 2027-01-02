@@ -1,6 +1,276 @@
 {
  "items": [
   {
+   "authority": "Norfolk",
+   "end": "2027-02-05",
+   "form": "temporary",
+   "geometry": {
+    "coordinates": [
+     [
+      1.10496,
+      52.75883
+     ],
+     [
+      1.10502,
+      52.75894
+     ],
+     [
+      1.10512,
+      52.75907
+     ],
+     [
+      1.10525,
+      52.75926
+     ],
+     [
+      1.10548,
+      52.7596
+     ],
+     [
+      1.10573,
+      52.76
+     ],
+     [
+      1.10597,
+      52.76039
+     ]
+    ],
+    "type": "LineString"
+   },
+   "id": "ARN-2600-73602753",
+   "match": "usrn",
+   "on": "ucr",
+   "ref": "ARN-2600-73602753",
+   "source_name": "Norfolk County Council, via Street Manager",
+   "start": "2027-01-11",
+   "title": "Temporary closure: Other Obstruction",
+   "url": "https://opendata.manage-roadworks.service.gov.uk/",
+   "usrn": "4600465",
+   "vehicles": "all_users",
+   "ways": [
+    "NK-UCR-57278"
+   ],
+   "where": "Park Lane"
+  },
+  {
+   "authority": "Birmingham",
+   "end": "2027-01-19",
+   "form": "temporary",
+   "geometry": {
+    "coordinates": [
+     [
+      -1.9559,
+      52.42172
+     ],
+     [
+      -1.95528,
+      52.42172
+     ],
+     [
+      -1.95473,
+      52.42168
+     ]
+    ],
+    "type": "LineString"
+   },
+   "id": "ARN-4605-14198644",
+   "match": "usrn",
+   "ref": "ARN-4605-14198644",
+   "source_name": "Birmingham City Council, via Street Manager",
+   "start": "2027-01-18",
+   "title": "Temporary closure: Permit Crane: 17192630-Tree pruning and vegetation clearance",
+   "url": "https://opendata.manage-roadworks.service.gov.uk/",
+   "usrn": "2704044",
+   "vehicles": "all_users",
+   "ways": [
+    "BI-3270-49813cdbf2"
+   ],
+   "where": "Hay Green Lane"
+  },
+  {
+   "authority": "Leeds",
+   "end": "2027-01-14",
+   "form": "temporary",
+   "geometry": {
+    "coordinates": [
+     [
+      -1.63535,
+      53.78441
+     ],
+     [
+      -1.6346,
+      53.78441
+     ],
+     [
+      -1.63413,
+      53.78442
+     ],
+     [
+      -1.634,
+      53.78443
+     ],
+     [
+      -1.63395,
+      53.78444
+     ],
+     [
+      -1.6339,
+      53.78445
+     ],
+     [
+      -1.63386,
+      53.78447
+     ],
+     [
+      -1.63385,
+      53.78448
+     ],
+     [
+      -1.63383,
+      53.78451
+     ],
+     [
+      -1.63331,
+      53.78568
+     ],
+     [
+      -1.63315,
+      53.78602
+     ],
+     [
+      -1.63308,
+      53.78616
+     ],
+     [
+      -1.63285,
+      53.78647
+     ],
+     [
+      -1.63278,
+      53.7866
+     ],
+     [
+      -1.63276,
+      53.78665
+     ],
+     [
+      -1.63275,
+      53.78668
+     ],
+     [
+      -1.63273,
+      53.78677
+     ],
+     [
+      -1.63272,
+      53.78683
+     ],
+     [
+      -1.63272,
+      53.78691
+     ],
+     [
+      -1.63274,
+      53.78708
+     ],
+     [
+      -1.63274,
+      53.78724
+     ],
+     [
+      -1.63274,
+      53.78744
+     ],
+     [
+      -1.63273,
+      53.78755
+     ],
+     [
+      -1.6327,
+      53.78777
+     ],
+     [
+      -1.63266,
+      53.78807
+     ],
+     [
+      -1.63262,
+      53.7882
+     ],
+     [
+      -1.63259,
+      53.78825
+     ],
+     [
+      -1.63256,
+      53.78827
+     ],
+     [
+      -1.63254,
+      53.78829
+     ],
+     [
+      -1.6325,
+      53.78831
+     ],
+     [
+      -1.63248,
+      53.78833
+     ],
+     [
+      -1.63245,
+      53.78834
+     ],
+     [
+      -1.63239,
+      53.78836
+     ],
+     [
+      -1.63235,
+      53.78837
+     ],
+     [
+      -1.63232,
+      53.78838
+     ],
+     [
+      -1.63224,
+      53.78839
+     ],
+     [
+      -1.63217,
+      53.78841
+     ],
+     [
+      -1.63195,
+      53.78843
+     ],
+     [
+      -1.63131,
+      53.78848
+     ],
+     [
+      -1.63099,
+      53.78852
+     ]
+    ],
+    "type": "LineString"
+   },
+   "id": "ARN-4720-27162570",
+   "match": "usrn",
+   "ref": "ARN-4720-27162570",
+   "source_name": "Leeds City Council, via Street Manager",
+   "start": "2027-01-14",
+   "title": "Temporary closure: ICN2600468",
+   "url": "https://opendata.manage-roadworks.service.gov.uk/",
+   "usrn": "23005704",
+   "vehicles": "all_users",
+   "ways": [
+    "LD-154-3958216905"
+   ],
+   "where": "Green Lane"
+  },
+  {
    "authority": "Wakefield",
    "end": "2027-01-15",
    "form": "temporary",
@@ -526,16 +796,108 @@
     "WE-65-18925ef4c0"
    ],
    "where": "Lawns Lane"
+  },
+  {
+   "authority": "Cheshire West and Chester",
+   "end": "2027-01-15",
+   "form": "temporary",
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       -2.76114,
+       53.02787
+      ],
+      [
+       -2.76132,
+       53.02798
+      ],
+      [
+       -2.76146,
+       53.02804
+      ],
+      [
+       -2.76156,
+       53.02811
+      ],
+      [
+       -2.7617,
+       53.02829
+      ],
+      [
+       -2.76172,
+       53.02832
+      ]
+     ],
+     [
+      [
+       -2.76172,
+       53.02832
+      ],
+      [
+       -2.76202,
+       53.02874
+      ],
+      [
+       -2.76213,
+       53.02887
+      ],
+      [
+       -2.76223,
+       53.02902
+      ],
+      [
+       -2.76225,
+       53.02907
+      ],
+      [
+       -2.76224,
+       53.02917
+      ],
+      [
+       -2.76221,
+       53.02934
+      ],
+      [
+       -2.76214,
+       53.0296
+      ],
+      [
+       -2.76212,
+       53.02964
+      ]
+     ]
+    ],
+    "type": "MultiLineString"
+   },
+   "id": "ARN-665-42512041",
+   "match": "usrn",
+   "ref": "ARN-665-42512041",
+   "source_name": "Cheshire West And Chester Council, via Street Manager",
+   "start": "2027-01-15",
+   "title": "Temporary closure: (18561) Street Lighting Column Replacement",
+   "url": "https://opendata.manage-roadworks.service.gov.uk/",
+   "usrn": "6900893",
+   "vehicles": "all_users",
+   "ways": [
+    "CC-BY11/2-3d1511ecfb",
+    "CC-BY11/3-70daa022c9"
+   ],
+   "where": "Hollowood Road"
   }
  ],
  "months": [
+  "2026-12",
   "2026-11",
-  "2026-10",
-  "2026-09"
+  "2026-10"
  ],
- "records": 37468,
+ "records": 31630,
  "source": {
   "authorities": [
+   "Birmingham",
+   "Cheshire West and Chester",
+   "Leeds",
+   "Norfolk",
    "Wakefield"
   ],
   "endpoint": "https://opendata.manage-roadworks.service.gov.uk/",
